@@ -1,20 +1,26 @@
-# Sitemap build 2026-11-28
+# Sitemap build 2026-11-29
 
 Checked 9000 pages this run (0 transient, kept previous verdict).
 
 ## city
 
 - Candidates: 4959 (not yet checked: 0)
-- Listed: 1454 (previous: 1454)
-- Added: 0, removed: 0
-- Verdicts: noindex 3373, pass 1454, http-404 124, no-canonical 8
+- Listed: 1455 (previous: 1454)
+- Added: 1, removed: 0
+- Verdicts: noindex 3372, pass 1455, no-canonical 103, http-404 29
+
+<details><summary>Added (1)</summary>
+
+- https://www.findroofingpros.com/waterford
+
+</details>
 
 ## city-service
 
 - Candidates: 25100 (not yet checked: 0)
 - Listed: 24 (previous: 24)
 - Added: 0, removed: 0
-- Verdicts: noindex 24449, http-404 453, no-canonical 164, pass 24, http-301 9, no-count 1
+- Verdicts: noindex 24449, http-404 419, no-canonical 198, pass 24, http-301 9, no-count 1
 
 ## state
 
