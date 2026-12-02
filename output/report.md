@@ -1,4 +1,4 @@
-# Sitemap build 2026-11-30
+# Sitemap build 2026-12-02
 
 Checked 9000 pages this run (0 transient, kept previous verdict).
 
@@ -14,7 +14,7 @@ Checked 9000 pages this run (0 transient, kept previous verdict).
 - Candidates: 25100 (not yet checked: 0)
 - Listed: 24 (previous: 24)
 - Added: 0, removed: 0
-- Verdicts: noindex 24449, no-canonical 410, http-404 207, pass 24, http-301 9, no-count 1
+- Verdicts: noindex 24449, no-canonical 537, http-404 80, pass 24, http-301 9, no-count 1
 
 ## state
 
