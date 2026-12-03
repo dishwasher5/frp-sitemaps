@@ -1,6 +1,6 @@
-# Sitemap build 2026-12-02
+# Sitemap build 2026-12-03
 
-Checked 9000 pages this run (0 transient, kept previous verdict).
+Checked 8292 pages this run (0 transient, kept previous verdict).
 
 ## city
 
@@ -14,7 +14,7 @@ Checked 9000 pages this run (0 transient, kept previous verdict).
 - Candidates: 25100 (not yet checked: 0)
 - Listed: 24 (previous: 24)
 - Added: 0, removed: 0
-- Verdicts: noindex 24449, no-canonical 537, http-404 80, pass 24, http-301 9, no-count 1
+- Verdicts: noindex 24449, no-canonical 617, pass 24, http-301 9, no-count 1
 
 ## state
 
@@ -28,9 +28,16 @@ RSS feed `feed.xml`: 20 posts.
 ## posts
 
 - Candidates: 60 (not yet checked: 0)
-- Listed: 58 (previous: 58)
-- Added: 0, removed: 0
-- Verdicts: pass 58, scheduled 2
+- Listed: 60 (previous: 58)
+- Added: 2, removed: 0
+- Verdicts: pass 60
+
+<details><summary>Added (2)</summary>
+
+- https://www.findroofingpros.com/blog/angi-vs-homeadvisor-vs-thumbtack-for-roofers
+- https://www.findroofingpros.com/blog/tpo-vs-epdm-vs-pvc-roofing
+
+</details>
 
 ## state-service
 
