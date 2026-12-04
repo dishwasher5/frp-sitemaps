@@ -1,6 +1,6 @@
-# Sitemap build 2026-12-03
+# Sitemap build 2026-12-04
 
-Checked 8292 pages this run (0 transient, kept previous verdict).
+Checked 2734 pages this run (0 transient, kept previous verdict).
 
 ## city
 
@@ -28,16 +28,9 @@ RSS feed `feed.xml`: 20 posts.
 ## posts
 
 - Candidates: 60 (not yet checked: 0)
-- Listed: 60 (previous: 58)
-- Added: 2, removed: 0
+- Listed: 60 (previous: 60)
+- Added: 0, removed: 0
 - Verdicts: pass 60
-
-<details><summary>Added (2)</summary>
-
-- https://www.findroofingpros.com/blog/angi-vs-homeadvisor-vs-thumbtack-for-roofers
-- https://www.findroofingpros.com/blog/tpo-vs-epdm-vs-pvc-roofing
-
-</details>
 
 ## state-service
 
@@ -62,10 +55,16 @@ RSS feed `feed.xml`: 20 posts.
 
 ## profiles
 
-- Candidates: 16812 (not yet checked: 0)
-- Listed: 15022 (previous: 15022)
-- Added: 0, removed: 0
-- Verdicts: pass 15022, http-301 1718, noindex 56, canonical-elsewhere 10, http-404 6
+- Candidates: 16813 (not yet checked: 0)
+- Listed: 15023 (previous: 15022)
+- Added: 1, removed: 0
+- Verdicts: pass 15023, http-301 1718, noindex 56, canonical-elsewhere 10, http-404 6
+
+<details><summary>Added (1)</summary>
+
+- https://www.findroofingpros.com/florida/fort-lauderdale/republic-windows-doors-roofing
+
+</details>
 
 ## Thin pages Google can still index
 
