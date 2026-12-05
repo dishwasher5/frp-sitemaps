@@ -1,6 +1,6 @@
-# Sitemap build 2026-12-04
+# Sitemap build 2026-12-05
 
-Checked 2734 pages this run (0 transient, kept previous verdict).
+Checked 9000 pages this run (0 transient, kept previous verdict).
 
 ## city
 
@@ -56,15 +56,9 @@ RSS feed `feed.xml`: 20 posts.
 ## profiles
 
 - Candidates: 16813 (not yet checked: 0)
-- Listed: 15023 (previous: 15022)
-- Added: 1, removed: 0
+- Listed: 15023 (previous: 15023)
+- Added: 0, removed: 0
 - Verdicts: pass 15023, http-301 1718, noindex 56, canonical-elsewhere 10, http-404 6
-
-<details><summary>Added (1)</summary>
-
-- https://www.findroofingpros.com/florida/fort-lauderdale/republic-windows-doors-roofing
-
-</details>
 
 ## Thin pages Google can still index
 
