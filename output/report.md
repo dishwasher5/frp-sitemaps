@@ -1,4 +1,4 @@
-# Sitemap build 2026-12-05
+# Sitemap build 2026-12-06
 
 Checked 9000 pages this run (0 transient, kept previous verdict).
 
