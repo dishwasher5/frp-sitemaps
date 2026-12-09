@@ -1,20 +1,26 @@
-# Sitemap build 2026-12-08
+# Sitemap build 2026-12-09
 
 Checked 9000 pages this run (0 transient, kept previous verdict).
 
 ## city
 
 - Candidates: 4959 (not yet checked: 0)
-- Listed: 1455 (previous: 1455)
-- Added: 0, removed: 0
-- Verdicts: noindex 3372, pass 1455, no-canonical 103, http-404 29
+- Listed: 1456 (previous: 1455)
+- Added: 1, removed: 0
+- Verdicts: noindex 3371, pass 1456, no-canonical 103, http-404 29
+
+<details><summary>Added (1)</summary>
+
+- https://www.findroofingpros.com/texas/huffman
+
+</details>
 
 ## city-service
 
 - Candidates: 25100 (not yet checked: 0)
 - Listed: 24 (previous: 24)
 - Added: 0, removed: 0
-- Verdicts: noindex 24449, no-canonical 617, pass 24, http-301 9, no-count 1
+- Verdicts: noindex 24444, no-canonical 622, pass 24, http-301 9, no-count 1
 
 ## state
 
