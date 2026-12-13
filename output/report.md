@@ -1,13 +1,20 @@
-# Sitemap build 2026-12-12
+# Sitemap build 2026-12-13
 
-Checked 9000 pages this run (0 transient, kept previous verdict).
+Checked 6274 pages this run (0 transient, kept previous verdict).
 
 ## city
 
 - Candidates: 4959 (not yet checked: 0)
-- Listed: 1456 (previous: 1456)
-- Added: 0, removed: 0
-- Verdicts: noindex 3371, pass 1456, no-canonical 103, http-404 29
+- Listed: 1454 (previous: 1456)
+- Added: 0, removed: 2
+- Verdicts: noindex 3373, pass 1454, no-canonical 103, http-404 29
+
+<details><summary>Removed (2)</summary>
+
+- https://www.findroofingpros.com/michigan/attica (noindex)
+- https://www.findroofingpros.com/new-york/farmingdale (noindex)
+
+</details>
 
 ## city-service
 
