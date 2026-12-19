@@ -1,4 +1,4 @@
-# Sitemap build 2026-12-18
+# Sitemap build 2026-12-19
 
 Checked 9000 pages this run (0 transient, kept previous verdict).
 
@@ -56,15 +56,9 @@ RSS feed `feed.xml`: 20 posts.
 ## profiles
 
 - Candidates: 16814 (not yet checked: 0)
-- Listed: 15024 (previous: 15023)
-- Added: 1, removed: 0
+- Listed: 15024 (previous: 15024)
+- Added: 0, removed: 0
 - Verdicts: pass 15024, http-301 1718, noindex 56, canonical-elsewhere 10, http-404 6
-
-<details><summary>Added (1)</summary>
-
-- https://www.findroofingpros.com/texas/decatur/snow-roofing-exteriors
-
-</details>
 
 ## Thin pages Google can still index
 
