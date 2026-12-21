@@ -1,6 +1,6 @@
-# Sitemap build 2026-12-20
+# Sitemap build 2026-12-21
 
-Checked 9000 pages this run (0 transient, kept previous verdict).
+Checked 6275 pages this run (0 transient, kept previous verdict).
 
 ## city
 
@@ -56,23 +56,9 @@ RSS feed `feed.xml`: 20 posts.
 ## profiles
 
 - Candidates: 16814 (not yet checked: 0)
-- Listed: 15015 (previous: 15024)
-- Added: 0, removed: 9
+- Listed: 15015 (previous: 15015)
+- Added: 0, removed: 0
 - Verdicts: pass 15015, http-301 1727, noindex 56, canonical-elsewhere 10, http-404 6
-
-<details><summary>Removed (9)</summary>
-
-- https://www.findroofingpros.com/alabama/birmingham/elite-roofing-llc-3120 (http-301)
-- https://www.findroofingpros.com/michigan/attica/elevation-roofing-and-contracting-2779 (http-301)
-- https://www.findroofingpros.com/michigan/attica/elevation-roofing-and-contracting-9991 (http-301)
-- https://www.findroofingpros.com/michigan/carleton/ripcord-construction-2807 (http-301)
-- https://www.findroofingpros.com/michigan/erie/phillips-residential-roofing-l-l-c-2806 (http-301)
-- https://www.findroofingpros.com/missouri/kansas-city/jr-co-2782 (http-301)
-- https://www.findroofingpros.com/montana/bozeman/advanced-roofing-plus-of-montana-11391 (http-301)
-- https://www.findroofingpros.com/new-jersey/spring-lake/paramount-home-solutions-2843 (http-301)
-- https://www.findroofingpros.com/new-york/farmingdale/all-american-home-improvement-inc-2761 (http-301)
-
-</details>
 
 ## Thin pages Google can still index
 
