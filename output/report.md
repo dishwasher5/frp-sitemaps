@@ -1,6 +1,6 @@
-# Sitemap build 2026-12-21
+# Sitemap build 2026-12-22
 
-Checked 6275 pages this run (0 transient, kept previous verdict).
+Checked 8999 pages this run (36 transient, kept previous verdict).
 
 ## city
 
@@ -56,9 +56,19 @@ RSS feed `feed.xml`: 20 posts.
 ## profiles
 
 - Candidates: 16814 (not yet checked: 0)
-- Listed: 15015 (previous: 15015)
-- Added: 0, removed: 0
-- Verdicts: pass 15015, http-301 1727, noindex 56, canonical-elsewhere 10, http-404 6
+- Listed: 15010 (previous: 15015)
+- Added: 0, removed: 5
+- Verdicts: pass 15010, http-301 1732, noindex 56, canonical-elsewhere 10, http-404 6
+
+<details><summary>Removed (5)</summary>
+
+- https://www.findroofingpros.com/oklahoma/edmond/i-b-roofing-construction (http-301)
+- https://www.findroofingpros.com/pennsylvania/collegeville/labrusciano-roofing-exteriors-2848 (http-301)
+- https://www.findroofingpros.com/virginia/manassas/ebenezer-roofing-llc (http-301)
+- https://www.findroofingpros.com/virginia/manassas/ebenezer-roofing-llc-2912 (http-301)
+- https://www.findroofingpros.com/virginia/manassas/marshall-roofing-siding-windows-inc-5058 (http-301)
+
+</details>
 
 ## Thin pages Google can still index
 
