@@ -6,7 +6,21 @@
   <description>Roofing cost guides, state licensing guides and homeowner advice from Find Roofing Pros.</description>
   <language>en-us</language>
   <atom:link href="https://www.findroofingpros.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 30 Nov 2026 07:39:00 -0600</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 06:11:04 -0600</lastBuildDate>
+  <item>
+    <title>Roofer scams: how to spot them before you pay</title>
+    <link>https://www.findroofingpros.com/blog/roofer-scams-how-to-spot-them-before-you-pay</link>
+    <guid isPermaLink="true">https://www.findroofingpros.com/blog/roofer-scams-how-to-spot-them-before-you-pay</guid>
+    <pubDate>Thu, 24 Dec 2026 00:05:00 -0600</pubDate>
+    <description>Roofer scams follow a few patterns: uninvited visits, fake inspections, deductible offers, big upfront payments. Here is how to spot each one.</description>
+  </item>
+  <item>
+    <title>Do Home Warranties Cover Roofs? What the Sample Contracts Say</title>
+    <link>https://www.findroofingpros.com/blog/do-home-warranties-cover-roofs</link>
+    <guid isPermaLink="true">https://www.findroofingpros.com/blog/do-home-warranties-cover-roofs</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 -0600</pubDate>
+    <description>In three sample home warranty contracts, roof coverage is a capped leak add-on, not replacement. Here is the exact wording and what it excludes.</description>
+  </item>
   <item>
     <title>Angi vs HomeAdvisor vs Thumbtack vs FindRoofingPros: Where to Find a Roofer (2026)</title>
     <link>https://www.findroofingpros.com/blog/angi-vs-homeadvisor-vs-thumbtack-for-roofers</link>
@@ -132,20 +146,6 @@
     <guid isPermaLink="true">https://www.findroofingpros.com/blog/can-you-repair-a-roof-yourself-where-diy-actually-makes-sense</guid>
     <pubDate>Sat, 03 Oct 2026 06:39:00 -0500</pubDate>
     <description>Some roof repairs are safe to DIY, others aren't. See which fixes are reasonable for homeowners and which ones need a licensed roofing professional.</description>
-  </item>
-  <item>
-    <title>Does Homeowners Insurance Cover Roof Replacement?</title>
-    <link>https://www.findroofingpros.com/blog/does-homeowners-insurance-cover-roof-replacement</link>
-    <guid isPermaLink="true">https://www.findroofingpros.com/blog/does-homeowners-insurance-cover-roof-replacement</guid>
-    <pubDate>Sun, 27 Sep 2026 16:10:00 -0500</pubDate>
-    <description>Does homeowners insurance cover roof replacement? Only for sudden storm or fire damage, not wear and aging. What's covered and how claims get approved.</description>
-  </item>
-  <item>
-    <title>New Roof Installation: What to Expect Day by Day</title>
-    <link>https://www.findroofingpros.com/blog/new-roof-installation-what-to-expect-day-by-day</link>
-    <guid isPermaLink="true">https://www.findroofingpros.com/blog/new-roof-installation-what-to-expect-day-by-day</guid>
-    <pubDate>Thu, 24 Sep 2026 00:34:00 -0500</pubDate>
-    <description>How long does it take to replace a roof? Most take 1–3 days. See what happens each day, from tear-off and dry-in to flashing, shingles and cleanup.</description>
   </item>
 </channel>
 </rss>

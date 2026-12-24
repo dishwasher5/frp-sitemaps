@@ -1,4 +1,4 @@
-# Sitemap build 2026-12-23
+# Sitemap build 2026-12-24
 
 Checked 9000 pages this run (0 transient, kept previous verdict).
 
@@ -14,7 +14,7 @@ Checked 9000 pages this run (0 transient, kept previous verdict).
 - Candidates: 25100 (not yet checked: 0)
 - Listed: 24 (previous: 24)
 - Added: 0, removed: 0
-- Verdicts: noindex 24443, no-canonical 623, pass 24, http-301 9, no-count 1
+- Verdicts: noindex 24442, no-canonical 624, pass 24, http-301 9, no-count 1
 
 ## state
 
@@ -27,10 +27,17 @@ RSS feed `feed.xml`: 20 posts.
 
 ## posts
 
-- Candidates: 60 (not yet checked: 0)
-- Listed: 60 (previous: 60)
-- Added: 0, removed: 0
-- Verdicts: pass 60
+- Candidates: 62 (not yet checked: 0)
+- Listed: 62 (previous: 60)
+- Added: 2, removed: 0
+- Verdicts: pass 62
+
+<details><summary>Added (2)</summary>
+
+- https://www.findroofingpros.com/blog/do-home-warranties-cover-roofs
+- https://www.findroofingpros.com/blog/roofer-scams-how-to-spot-them-before-you-pay
+
+</details>
 
 ## state-service
 
