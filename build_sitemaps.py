@@ -34,7 +34,7 @@ import urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timezone
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, unquote
 from xml.sax.saxutils import escape
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -109,7 +109,8 @@ def _attrs(tag):
 
 def _norm(url):
     p = urlsplit(url.strip())
-    return f"{p.scheme.lower()}://{p.netloc.lower()}{p.path.rstrip('/') or '/'}"
+    # canonicals arrive percent-encoded (and sometimes as entities) while our URLs are raw: compare decoded
+    return f"{p.scheme.lower()}://{p.netloc.lower()}{unquote(html.unescape(p.path)).rstrip('/') or '/'}"
 
 
 def fingerprint(body):
