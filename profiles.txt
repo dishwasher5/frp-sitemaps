@@ -228,7 +228,6 @@ arizona/fountain-hills/roof-king
 arizona/fountain-hills/simon-roofing
 arizona/gilbert/all-storm-roofing-and-construction
 arizona/gilbert/arizona-roofing-systems
-arizona/gilbert/arizona-roofing-systems-8700
 arizona/gilbert/black-wolf-roofing
 arizona/gilbert/built-roofing-contracting
 arizona/gilbert/cactus-state-roofing-llc
@@ -498,7 +497,6 @@ arkansas/hot-springs/final-touch-roofing-inc
 arkansas/hot-springs/jj-sons-roofing
 arkansas/hot-springs/metal-roof-pros-llc
 arkansas/hot-springs/speedy-gonzalez-roofing
-arkansas/hot-springs/speedy-gonzalez-roofing-5094
 arkansas/hot-springs/united-roofing-remodel
 arkansas/hot-springs/willis-son-roofing-and-seamless-gutters
 arkansas/jacksonville/raintight-roofing-inc
@@ -4737,7 +4735,6 @@ indiana/carmel/element-roofing
 indiana/carmel/elevated-exteriors
 indiana/carmel/gemini-general-contracting
 indiana/carmel/hudson-roofing
-indiana/carmel/hudson-roofing-14967
 indiana/carmel/jax-roofing-company
 indiana/carmel/kellers-roofing-restoration-llc
 indiana/carmel/mister-quik-home-services
@@ -8455,7 +8452,6 @@ new-jersey/sparta/homeland-remodeling-group
 new-jersey/spring-lake/lgc-roofing
 new-jersey/spring-lake/liv-construction
 new-jersey/spring-lake/paramount-home-solutions
-new-jersey/spring-lake/paramount-home-solutions-16018
 new-jersey/spring-lake/reliable-roof-group
 new-jersey/springfield/all-tech-business-solutions
 new-jersey/springfield/jersey-eco-roofing
@@ -9626,7 +9622,6 @@ north-carolina/wilmington/osprey-roofing-company
 north-carolina/wilmington/palmetto-roofers
 north-carolina/wilmington/patriot-roofing-company
 north-carolina/wilmington/priceless-home-improvement-llc
-north-carolina/wilmington/province-roofing-and-construction-llc
 north-carolina/wilmington/province-roofing-and-construction-llc-19644
 north-carolina/wilmington/ready-roofing
 north-carolina/wilmington/roof-methods
@@ -9760,7 +9755,6 @@ ohio/cincinnati/do-it-all-construction
 ohio/cincinnati/eckstein-roofing-co
 ohio/cincinnati/empire-contractors-llc
 ohio/cincinnati/ford-son-roofing-co
-ohio/cincinnati/ford-son-roofing-co-15462
 ohio/cincinnati/ford-son-roofing-co-7210
 ohio/cincinnati/gendir-roofing
 ohio/cincinnati/good-garages-and-exteriors
@@ -12016,7 +12010,6 @@ texas/beaumont/proper-remodels-construction-llc
 texas/bellaire/abbott-and-crane-construction
 texas/bellville/target-roofing
 texas/belton/birdcreek-roofing
-texas/belton/birdcreek-roofing-12245
 texas/belton/roof-ranger-restoration
 texas/belton/target-solutions-belton
 texas/benbrook/aks-roofing-construction
@@ -14506,7 +14499,6 @@ washington/lynnwood/elite-gold-roofing
 washington/lynnwood/gold-roofing-llc
 washington/lynnwood/mountain-goat-roofing
 washington/lynnwood/roofing-specialists-northwest
-washington/lynnwood/roofing-specialists-northwest-2276
 washington/lynnwood/sound-roof-services
 washington/lynnwood/speedy-roofing-inc
 washington/maple-valley/casillas-construction-llc
@@ -14529,7 +14521,6 @@ washington/moses-lake/altamount-roofing-llc
 washington/mount-vernon/fl-construction
 washington/mount-vernon/peaks-northwest-roofing
 washington/mukilteo/america-1st-roofing-builders-inc
-washington/mukilteo/america-1st-roofing-builders-inc-6924
 washington/mukilteo/james-king-roofing-llc
 washington/mukilteo/legacy-roofing-northwest
 washington/mukilteo/polar-bear-energy-solutions-polar-bear-exterior-solutions
