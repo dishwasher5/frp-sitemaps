@@ -1,223 +1,285 @@
-# Sitemap build 2026-12-25
+# Sitemap build 2026-12-26
 
 Checked 9000 pages this run (0 transient, kept previous verdict).
 
 ## city
 
 - Candidates: 4959 (not yet checked: 0)
-- Listed: 1454 (previous: 1454)
-- Added: 0, removed: 0
-- Verdicts: noindex 3373, pass 1454, no-canonical 103, http-404 29
+- Listed: 1453 (previous: 1454)
+- Added: 0, removed: 1
+- Verdicts: noindex 3374, pass 1453, no-canonical 103, http-404 29
 
-## city-service
+<details><summary>Removed (1)</summary>
+
+- https://www.findroofingpros.com/texas/belton (noindex)
+
+</details>
+
+## city-service — NOT PUBLISHED
 
 - Candidates: 25100 (not yet checked: 0)
-- Listed: 566 (previous: 24)
-- Added: 542, removed: 0
-- Verdicts: noindex 23901, no-canonical 623, pass 566, http-301 9, no-count 1
+- Listed: 111 (previous: 566)
+- Added: 51, removed: 506
+- Verdicts: noindex 24356, no-canonical 623, pass 111, http-301 9, no-count 1
 
-<details><summary>Added (542)</summary>
+<details><summary>Added (51)</summary>
 
-- https://www.findroofingpros.com/illinois/gurnee/commercial-roofing
-- https://www.findroofingpros.com/illinois/gurnee/gutter-installation-repair
-- https://www.findroofingpros.com/illinois/gurnee/residential-roofing
-- https://www.findroofingpros.com/louisiana/baton-rouge/skylight-installation
-- https://www.findroofingpros.com/louisiana/baton-rouge/storm-damage-repair
-- https://www.findroofingpros.com/louisiana/baton-rouge/tile-roofing
-- https://www.findroofingpros.com/maryland/baltimore/asphalt-shingles
-- https://www.findroofingpros.com/maryland/baltimore/commercial-roofing
-- https://www.findroofingpros.com/maryland/baltimore/flat-roofing
-- https://www.findroofingpros.com/maryland/baltimore/gutter-installation-repair
-- https://www.findroofingpros.com/maryland/baltimore/industrial-roofing
-- https://www.findroofingpros.com/maryland/baltimore/metal-roofing
-- https://www.findroofingpros.com/maryland/baltimore/residential-roofing
-- https://www.findroofingpros.com/maryland/baltimore/roof-inspection
-- https://www.findroofingpros.com/maryland/baltimore/roof-installation
-- https://www.findroofingpros.com/maryland/baltimore/roof-repair
-- https://www.findroofingpros.com/maryland/baltimore/roof-replacement
-- https://www.findroofingpros.com/maryland/baltimore/slate-roofing
-- https://www.findroofingpros.com/maryland/baltimore/storm-damage-repair
-- https://www.findroofingpros.com/maryland/beltsville/asphalt-shingles
-- https://www.findroofingpros.com/maryland/beltsville/commercial-roofing
-- https://www.findroofingpros.com/maryland/beltsville/flat-roofing
-- https://www.findroofingpros.com/maryland/beltsville/gutter-installation-repair
-- https://www.findroofingpros.com/maryland/beltsville/metal-roofing
-- https://www.findroofingpros.com/maryland/beltsville/residential-roofing
-- https://www.findroofingpros.com/maryland/beltsville/roof-installation
-- https://www.findroofingpros.com/maryland/beltsville/roof-repair
-- https://www.findroofingpros.com/maryland/beltsville/roof-replacement
-- https://www.findroofingpros.com/maryland/bowie/asphalt-shingles
-- https://www.findroofingpros.com/maryland/bowie/commercial-roofing
-- https://www.findroofingpros.com/maryland/bowie/gutter-installation-repair
-- https://www.findroofingpros.com/maryland/bowie/residential-roofing
-- https://www.findroofingpros.com/maryland/bowie/roof-inspection
-- https://www.findroofingpros.com/maryland/bowie/roof-installation
-- https://www.findroofingpros.com/maryland/bowie/roof-repair
-- https://www.findroofingpros.com/maryland/bowie/roof-replacement
-- https://www.findroofingpros.com/maryland/bowie/storm-damage-repair
-- https://www.findroofingpros.com/maryland/crofton/residential-roofing
-- https://www.findroofingpros.com/maryland/frederick/asphalt-shingles
-- https://www.findroofingpros.com/maryland/frederick/chimney-repair-flashing
-- https://www.findroofingpros.com/maryland/frederick/commercial-roofing
-- https://www.findroofingpros.com/maryland/frederick/emergency-roofing
-- https://www.findroofingpros.com/maryland/frederick/flat-roofing
-- https://www.findroofingpros.com/maryland/frederick/gutter-installation-repair
-- https://www.findroofingpros.com/maryland/frederick/metal-roofing
-- https://www.findroofingpros.com/maryland/frederick/residential-roofing
-- https://www.findroofingpros.com/maryland/frederick/roof-inspection
-- https://www.findroofingpros.com/maryland/frederick/roof-installation
-- https://www.findroofingpros.com/maryland/frederick/roof-repair
-- https://www.findroofingpros.com/maryland/frederick/roof-replacement
-- https://www.findroofingpros.com/maryland/frederick/slate-roofing
-- https://www.findroofingpros.com/maryland/gambrills/gutter-installation-repair
-- https://www.findroofingpros.com/maryland/gambrills/residential-roofing
-- https://www.findroofingpros.com/maryland/gambrills/roof-installation
-- https://www.findroofingpros.com/maryland/gambrills/roof-repair
-- https://www.findroofingpros.com/maryland/gambrills/roof-replacement
-- https://www.findroofingpros.com/maryland/glen-burnie/residential-roofing
-- https://www.findroofingpros.com/maryland/glen-burnie/roof-installation
-- https://www.findroofingpros.com/maryland/glen-burnie/roof-repair
-- https://www.findroofingpros.com/massachusetts/andover/roof-repair
-- https://www.findroofingpros.com/massachusetts/andover/roof-replacement
-- https://www.findroofingpros.com/massachusetts/billerica/residential-roofing
-- https://www.findroofingpros.com/massachusetts/framingham/asphalt-shingles
-- https://www.findroofingpros.com/massachusetts/framingham/emergency-roofing
-- https://www.findroofingpros.com/massachusetts/framingham/gutter-installation-repair
-- https://www.findroofingpros.com/massachusetts/framingham/residential-roofing
-- https://www.findroofingpros.com/massachusetts/framingham/roof-installation
-- https://www.findroofingpros.com/massachusetts/framingham/roof-repair
-- https://www.findroofingpros.com/massachusetts/framingham/roof-replacement
-- https://www.findroofingpros.com/michigan/fraser/asphalt-shingles
-- https://www.findroofingpros.com/michigan/fraser/gutter-installation-repair
-- https://www.findroofingpros.com/michigan/fraser/residential-roofing
-- https://www.findroofingpros.com/michigan/fraser/roof-inspection
-- https://www.findroofingpros.com/michigan/fraser/roof-installation
-- https://www.findroofingpros.com/michigan/fraser/roof-repair
-- https://www.findroofingpros.com/michigan/fraser/roof-replacement
-- https://www.findroofingpros.com/michigan/fraser/storm-damage-repair
-- https://www.findroofingpros.com/minnesota/bloomington/asphalt-shingles
-- https://www.findroofingpros.com/minnesota/bloomington/flat-roofing
-- https://www.findroofingpros.com/minnesota/bloomington/metal-roofing
-- https://www.findroofingpros.com/minnesota/bloomington/residential-roofing
-- https://www.findroofingpros.com/minnesota/bloomington/roof-installation
-- https://www.findroofingpros.com/minnesota/bloomington/roof-repair
-- https://www.findroofingpros.com/minnesota/bloomington/roof-replacement
-- https://www.findroofingpros.com/minnesota/bloomington/storm-damage-repair
-- https://www.findroofingpros.com/minnesota/brooklyn-park/asphalt-shingles
-- https://www.findroofingpros.com/minnesota/brooklyn-park/commercial-roofing
-- https://www.findroofingpros.com/minnesota/brooklyn-park/gutter-installation-repair
-- https://www.findroofingpros.com/minnesota/brooklyn-park/residential-roofing
-- https://www.findroofingpros.com/minnesota/brooklyn-park/roof-inspection
-- https://www.findroofingpros.com/minnesota/brooklyn-park/roof-installation
-- https://www.findroofingpros.com/minnesota/brooklyn-park/roof-repair
-- https://www.findroofingpros.com/minnesota/brooklyn-park/roof-replacement
-- https://www.findroofingpros.com/minnesota/brooklyn-park/storm-damage-repair
-- https://www.findroofingpros.com/minnesota/burnsville/asphalt-shingles
-- https://www.findroofingpros.com/minnesota/burnsville/commercial-roofing
-- https://www.findroofingpros.com/minnesota/burnsville/gutter-installation-repair
-- https://www.findroofingpros.com/minnesota/burnsville/metal-roofing
-- https://www.findroofingpros.com/minnesota/burnsville/residential-roofing
-- https://www.findroofingpros.com/minnesota/burnsville/roof-inspection
-- https://www.findroofingpros.com/minnesota/burnsville/roof-installation
-- https://www.findroofingpros.com/minnesota/burnsville/roof-repair
-- https://www.findroofingpros.com/minnesota/burnsville/roof-replacement
-- https://www.findroofingpros.com/minnesota/burnsville/storm-damage-repair
-- https://www.findroofingpros.com/minnesota/eden-prairie/asphalt-shingles
-- https://www.findroofingpros.com/minnesota/eden-prairie/gutter-installation-repair
-- https://www.findroofingpros.com/minnesota/eden-prairie/metal-roofing
-- https://www.findroofingpros.com/minnesota/eden-prairie/residential-roofing
-- https://www.findroofingpros.com/minnesota/eden-prairie/roof-inspection
-- https://www.findroofingpros.com/minnesota/eden-prairie/roof-installation
-- https://www.findroofingpros.com/minnesota/eden-prairie/roof-repair
-- https://www.findroofingpros.com/minnesota/eden-prairie/roof-replacement
-- https://www.findroofingpros.com/minnesota/eden-prairie/storm-damage-repair
-- https://www.findroofingpros.com/minnesota/edina/residential-roofing
-- https://www.findroofingpros.com/minnesota/edina/roof-inspection
-- https://www.findroofingpros.com/minnesota/edina/roof-installation
-- https://www.findroofingpros.com/minnesota/edina/roof-repair
-- https://www.findroofingpros.com/minnesota/edina/roof-replacement
-- https://www.findroofingpros.com/minnesota/edina/storm-damage-repair
-- https://www.findroofingpros.com/mississippi/gulfport/asphalt-shingles
-- https://www.findroofingpros.com/mississippi/gulfport/commercial-roofing
-- https://www.findroofingpros.com/mississippi/gulfport/metal-roofing
-- https://www.findroofingpros.com/mississippi/gulfport/residential-roofing
-- https://www.findroofingpros.com/mississippi/gulfport/roof-installation
-- https://www.findroofingpros.com/mississippi/gulfport/roof-repair
-- https://www.findroofingpros.com/mississippi/gulfport/roof-replacement
-- https://www.findroofingpros.com/missouri/columbia/asphalt-shingles
-- https://www.findroofingpros.com/missouri/columbia/commercial-roofing
-- https://www.findroofingpros.com/missouri/columbia/flat-roofing
-- https://www.findroofingpros.com/missouri/columbia/gutter-installation-repair
-- https://www.findroofingpros.com/missouri/columbia/metal-roofing
-- https://www.findroofingpros.com/missouri/columbia/residential-roofing
-- https://www.findroofingpros.com/missouri/columbia/roof-inspection
-- https://www.findroofingpros.com/missouri/columbia/roof-installation
-- https://www.findroofingpros.com/missouri/columbia/roof-repair
-- https://www.findroofingpros.com/missouri/columbia/roof-replacement
-- https://www.findroofingpros.com/missouri/columbia/storm-damage-repair
-- https://www.findroofingpros.com/missouri/ellisville/asphalt-shingles
-- https://www.findroofingpros.com/missouri/ellisville/commercial-roofing
-- https://www.findroofingpros.com/missouri/ellisville/flat-roofing
-- https://www.findroofingpros.com/missouri/ellisville/gutter-installation-repair
-- https://www.findroofingpros.com/missouri/ellisville/metal-roofing
-- https://www.findroofingpros.com/missouri/ellisville/residential-roofing
-- https://www.findroofingpros.com/missouri/ellisville/roof-inspection
-- https://www.findroofingpros.com/missouri/ellisville/roof-repair
-- https://www.findroofingpros.com/missouri/ellisville/roof-replacement
-- https://www.findroofingpros.com/missouri/ellisville/storm-damage-repair
-- https://www.findroofingpros.com/missouri/fenton/commercial-roofing
-- https://www.findroofingpros.com/missouri/fenton/flat-roofing
-- https://www.findroofingpros.com/missouri/fenton/gutter-installation-repair
-- https://www.findroofingpros.com/missouri/fenton/metal-roofing
-- https://www.findroofingpros.com/missouri/fenton/residential-roofing
-- https://www.findroofingpros.com/missouri/fenton/roof-inspection
-- https://www.findroofingpros.com/missouri/fenton/roof-installation
-- https://www.findroofingpros.com/missouri/fenton/roof-repair
-- https://www.findroofingpros.com/missouri/fenton/roof-replacement
-- https://www.findroofingpros.com/missouri/fenton/storm-damage-repair
-- https://www.findroofingpros.com/missouri/grain-valley/commercial-roofing
-- https://www.findroofingpros.com/missouri/grain-valley/flat-roofing
-- https://www.findroofingpros.com/missouri/grain-valley/roof-installation
-- https://www.findroofingpros.com/missouri/grain-valley/roof-repair
-- https://www.findroofingpros.com/missouri/grain-valley/roof-replacement
-- https://www.findroofingpros.com/montana/billings/asphalt-shingles
-- https://www.findroofingpros.com/montana/billings/flat-roofing
-- https://www.findroofingpros.com/montana/billings/gutter-installation-repair
-- https://www.findroofingpros.com/montana/billings/metal-roofing
-- https://www.findroofingpros.com/montana/billings/residential-roofing
-- https://www.findroofingpros.com/montana/billings/roof-inspection
-- https://www.findroofingpros.com/montana/billings/roof-installation
-- https://www.findroofingpros.com/montana/billings/roof-repair
-- https://www.findroofingpros.com/montana/billings/roof-replacement
-- https://www.findroofingpros.com/montana/billings/storm-damage-repair
-- https://www.findroofingpros.com/new-hampshire/derry/asphalt-shingles
-- https://www.findroofingpros.com/new-hampshire/derry/gutter-installation-repair
-- https://www.findroofingpros.com/new-hampshire/derry/metal-roofing
-- https://www.findroofingpros.com/new-hampshire/derry/residential-roofing
-- https://www.findroofingpros.com/new-hampshire/derry/roof-inspection
-- https://www.findroofingpros.com/new-hampshire/derry/roof-installation
-- https://www.findroofingpros.com/new-hampshire/derry/roof-replacement
-- https://www.findroofingpros.com/new-jersey/clifton/asphalt-shingles
-- https://www.findroofingpros.com/new-jersey/clifton/gutter-installation-repair
-- https://www.findroofingpros.com/new-jersey/clifton/residential-roofing
-- https://www.findroofingpros.com/new-jersey/clifton/roof-installation
-- https://www.findroofingpros.com/new-jersey/clifton/roof-repair
-- https://www.findroofingpros.com/new-jersey/clifton/roof-replacement
-- https://www.findroofingpros.com/new-jersey/east-brunswick/asphalt-shingles
-- https://www.findroofingpros.com/new-jersey/east-brunswick/commercial-roofing
-- https://www.findroofingpros.com/new-jersey/east-brunswick/flat-roofing
-- https://www.findroofingpros.com/new-jersey/east-brunswick/gutter-installation-repair
-- https://www.findroofingpros.com/new-jersey/east-brunswick/residential-roofing
-- https://www.findroofingpros.com/new-jersey/east-brunswick/roof-installation
-- https://www.findroofingpros.com/new-jersey/east-brunswick/roof-repair
-- https://www.findroofingpros.com/new-jersey/east-brunswick/roof-replacement
-- https://www.findroofingpros.com/new-jersey/east-brunswick/storm-damage-repair
-- https://www.findroofingpros.com/new-mexico/albuquerque/asphalt-shingles
-- https://www.findroofingpros.com/new-mexico/albuquerque/commercial-roofing
-- https://www.findroofingpros.com/new-mexico/albuquerque/flat-roofing
-- https://www.findroofingpros.com/new-mexico/albuquerque/foam-roofing
-- https://www.findroofingpros.com/new-mexico/albuquerque/metal-roofing
-- https://www.findroofingpros.com/new-mexico/albuquerque/residential-roofing
+- https://www.findroofingpros.com/colorado/colorado-springs/asphalt-shingles
+- https://www.findroofingpros.com/colorado/colorado-springs/commercial-roofing
+- https://www.findroofingpros.com/colorado/colorado-springs/emergency-roofing
+- https://www.findroofingpros.com/colorado/colorado-springs/flat-roofing
+- https://www.findroofingpros.com/colorado/colorado-springs/gutter-installation-repair
+- https://www.findroofingpros.com/colorado/colorado-springs/metal-roofing
+- https://www.findroofingpros.com/colorado/colorado-springs/residential-roofing
+- https://www.findroofingpros.com/colorado/colorado-springs/roof-inspection
+- https://www.findroofingpros.com/colorado/colorado-springs/roof-installation
+- https://www.findroofingpros.com/colorado/colorado-springs/roof-repair
+- https://www.findroofingpros.com/colorado/colorado-springs/roof-replacement
+- https://www.findroofingpros.com/colorado/colorado-springs/storm-damage-repair
+- https://www.findroofingpros.com/colorado/colorado-springs/tile-roofing
+- https://www.findroofingpros.com/colorado/denver/asphalt-shingles
+- https://www.findroofingpros.com/colorado/denver/commercial-roofing
+- https://www.findroofingpros.com/colorado/denver/emergency-roofing
+- https://www.findroofingpros.com/colorado/denver/flat-roofing
+- https://www.findroofingpros.com/colorado/denver/gutter-installation-repair
+- https://www.findroofingpros.com/colorado/denver/metal-roofing
+- https://www.findroofingpros.com/colorado/denver/roof-ventilation
+- https://www.findroofingpros.com/colorado/denver/skylight-installation
+- https://www.findroofingpros.com/colorado/denver/storm-damage-repair
+- https://www.findroofingpros.com/colorado/denver/tile-roofing
+- https://www.findroofingpros.com/colorado/denver/wood-shake-shingles
+- https://www.findroofingpros.com/texas/dallas/asphalt-shingles
+- https://www.findroofingpros.com/texas/dallas/commercial-roofing
+- https://www.findroofingpros.com/texas/dallas/emergency-roofing
+- https://www.findroofingpros.com/texas/dallas/gutter-installation-repair
+- https://www.findroofingpros.com/texas/dallas/metal-roofing
+- https://www.findroofingpros.com/texas/dallas/multi-family-roofing
+- https://www.findroofingpros.com/texas/dallas/residential-roofing
+- https://www.findroofingpros.com/texas/dallas/roof-repair
+- https://www.findroofingpros.com/texas/dallas/roof-replacement
+- https://www.findroofingpros.com/texas/dallas/slate-roofing
+- https://www.findroofingpros.com/texas/dallas/storm-damage-repair
+- https://www.findroofingpros.com/texas/dallas/tile-roofing
+- https://www.findroofingpros.com/texas/fort-worth/asphalt-shingles
+- https://www.findroofingpros.com/texas/fort-worth/commercial-roofing
+- https://www.findroofingpros.com/texas/fort-worth/emergency-roofing
+- https://www.findroofingpros.com/texas/fort-worth/flat-roofing
+- https://www.findroofingpros.com/texas/fort-worth/gutter-installation-repair
+- https://www.findroofingpros.com/texas/fort-worth/industrial-roofing
+- https://www.findroofingpros.com/texas/fort-worth/metal-roofing
+- https://www.findroofingpros.com/texas/fort-worth/residential-roofing
+- https://www.findroofingpros.com/texas/fort-worth/roof-inspection
+- https://www.findroofingpros.com/texas/fort-worth/roof-installation
+- https://www.findroofingpros.com/texas/fort-worth/roof-repair
+- https://www.findroofingpros.com/texas/fort-worth/roof-replacement
+- https://www.findroofingpros.com/texas/fort-worth/slate-roofing
+- https://www.findroofingpros.com/texas/fort-worth/storm-damage-repair
+- https://www.findroofingpros.com/texas/fort-worth/tile-roofing
+
+</details>
+
+<details><summary>Removed (506)</summary>
+
+- https://www.findroofingpros.com/illinois/gurnee/commercial-roofing (noindex)
+- https://www.findroofingpros.com/illinois/gurnee/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/illinois/gurnee/residential-roofing (noindex)
+- https://www.findroofingpros.com/louisiana/baton-rouge/skylight-installation (noindex)
+- https://www.findroofingpros.com/louisiana/baton-rouge/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/louisiana/baton-rouge/tile-roofing (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/commercial-roofing (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/flat-roofing (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/industrial-roofing (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/metal-roofing (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/residential-roofing (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/roof-inspection (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/roof-installation (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/roof-repair (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/roof-replacement (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/slate-roofing (noindex)
+- https://www.findroofingpros.com/maryland/baltimore/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/maryland/beltsville/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/maryland/beltsville/commercial-roofing (noindex)
+- https://www.findroofingpros.com/maryland/beltsville/flat-roofing (noindex)
+- https://www.findroofingpros.com/maryland/beltsville/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/maryland/beltsville/metal-roofing (noindex)
+- https://www.findroofingpros.com/maryland/beltsville/residential-roofing (noindex)
+- https://www.findroofingpros.com/maryland/beltsville/roof-installation (noindex)
+- https://www.findroofingpros.com/maryland/beltsville/roof-repair (noindex)
+- https://www.findroofingpros.com/maryland/beltsville/roof-replacement (noindex)
+- https://www.findroofingpros.com/maryland/bowie/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/maryland/bowie/commercial-roofing (noindex)
+- https://www.findroofingpros.com/maryland/bowie/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/maryland/bowie/residential-roofing (noindex)
+- https://www.findroofingpros.com/maryland/bowie/roof-inspection (noindex)
+- https://www.findroofingpros.com/maryland/bowie/roof-installation (noindex)
+- https://www.findroofingpros.com/maryland/bowie/roof-repair (noindex)
+- https://www.findroofingpros.com/maryland/bowie/roof-replacement (noindex)
+- https://www.findroofingpros.com/maryland/bowie/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/maryland/crofton/residential-roofing (noindex)
+- https://www.findroofingpros.com/maryland/frederick/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/maryland/frederick/chimney-repair-flashing (noindex)
+- https://www.findroofingpros.com/maryland/frederick/commercial-roofing (noindex)
+- https://www.findroofingpros.com/maryland/frederick/emergency-roofing (noindex)
+- https://www.findroofingpros.com/maryland/frederick/flat-roofing (noindex)
+- https://www.findroofingpros.com/maryland/frederick/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/maryland/frederick/metal-roofing (noindex)
+- https://www.findroofingpros.com/maryland/frederick/residential-roofing (noindex)
+- https://www.findroofingpros.com/maryland/frederick/roof-inspection (noindex)
+- https://www.findroofingpros.com/maryland/frederick/roof-installation (noindex)
+- https://www.findroofingpros.com/maryland/frederick/roof-repair (noindex)
+- https://www.findroofingpros.com/maryland/frederick/roof-replacement (noindex)
+- https://www.findroofingpros.com/maryland/frederick/slate-roofing (noindex)
+- https://www.findroofingpros.com/maryland/gambrills/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/maryland/gambrills/residential-roofing (noindex)
+- https://www.findroofingpros.com/maryland/gambrills/roof-installation (noindex)
+- https://www.findroofingpros.com/maryland/gambrills/roof-repair (noindex)
+- https://www.findroofingpros.com/maryland/gambrills/roof-replacement (noindex)
+- https://www.findroofingpros.com/maryland/glen-burnie/residential-roofing (noindex)
+- https://www.findroofingpros.com/maryland/glen-burnie/roof-installation (noindex)
+- https://www.findroofingpros.com/maryland/glen-burnie/roof-repair (noindex)
+- https://www.findroofingpros.com/massachusetts/andover/roof-repair (noindex)
+- https://www.findroofingpros.com/massachusetts/andover/roof-replacement (noindex)
+- https://www.findroofingpros.com/massachusetts/billerica/residential-roofing (noindex)
+- https://www.findroofingpros.com/massachusetts/framingham/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/massachusetts/framingham/emergency-roofing (noindex)
+- https://www.findroofingpros.com/massachusetts/framingham/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/massachusetts/framingham/residential-roofing (noindex)
+- https://www.findroofingpros.com/massachusetts/framingham/roof-installation (noindex)
+- https://www.findroofingpros.com/massachusetts/framingham/roof-repair (noindex)
+- https://www.findroofingpros.com/massachusetts/framingham/roof-replacement (noindex)
+- https://www.findroofingpros.com/michigan/fraser/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/michigan/fraser/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/michigan/fraser/residential-roofing (noindex)
+- https://www.findroofingpros.com/michigan/fraser/roof-inspection (noindex)
+- https://www.findroofingpros.com/michigan/fraser/roof-installation (noindex)
+- https://www.findroofingpros.com/michigan/fraser/roof-repair (noindex)
+- https://www.findroofingpros.com/michigan/fraser/roof-replacement (noindex)
+- https://www.findroofingpros.com/michigan/fraser/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/minnesota/bloomington/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/minnesota/bloomington/flat-roofing (noindex)
+- https://www.findroofingpros.com/minnesota/bloomington/metal-roofing (noindex)
+- https://www.findroofingpros.com/minnesota/bloomington/residential-roofing (noindex)
+- https://www.findroofingpros.com/minnesota/bloomington/roof-installation (noindex)
+- https://www.findroofingpros.com/minnesota/bloomington/roof-repair (noindex)
+- https://www.findroofingpros.com/minnesota/bloomington/roof-replacement (noindex)
+- https://www.findroofingpros.com/minnesota/bloomington/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/minnesota/brooklyn-park/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/minnesota/brooklyn-park/commercial-roofing (noindex)
+- https://www.findroofingpros.com/minnesota/brooklyn-park/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/minnesota/brooklyn-park/residential-roofing (noindex)
+- https://www.findroofingpros.com/minnesota/brooklyn-park/roof-inspection (noindex)
+- https://www.findroofingpros.com/minnesota/brooklyn-park/roof-installation (noindex)
+- https://www.findroofingpros.com/minnesota/brooklyn-park/roof-repair (noindex)
+- https://www.findroofingpros.com/minnesota/brooklyn-park/roof-replacement (noindex)
+- https://www.findroofingpros.com/minnesota/brooklyn-park/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/minnesota/burnsville/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/minnesota/burnsville/commercial-roofing (noindex)
+- https://www.findroofingpros.com/minnesota/burnsville/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/minnesota/burnsville/metal-roofing (noindex)
+- https://www.findroofingpros.com/minnesota/burnsville/residential-roofing (noindex)
+- https://www.findroofingpros.com/minnesota/burnsville/roof-inspection (noindex)
+- https://www.findroofingpros.com/minnesota/burnsville/roof-installation (noindex)
+- https://www.findroofingpros.com/minnesota/burnsville/roof-repair (noindex)
+- https://www.findroofingpros.com/minnesota/burnsville/roof-replacement (noindex)
+- https://www.findroofingpros.com/minnesota/burnsville/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/minnesota/eden-prairie/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/minnesota/eden-prairie/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/minnesota/eden-prairie/metal-roofing (noindex)
+- https://www.findroofingpros.com/minnesota/eden-prairie/residential-roofing (noindex)
+- https://www.findroofingpros.com/minnesota/eden-prairie/roof-inspection (noindex)
+- https://www.findroofingpros.com/minnesota/eden-prairie/roof-installation (noindex)
+- https://www.findroofingpros.com/minnesota/eden-prairie/roof-repair (noindex)
+- https://www.findroofingpros.com/minnesota/eden-prairie/roof-replacement (noindex)
+- https://www.findroofingpros.com/minnesota/eden-prairie/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/minnesota/edina/residential-roofing (noindex)
+- https://www.findroofingpros.com/minnesota/edina/roof-inspection (noindex)
+- https://www.findroofingpros.com/minnesota/edina/roof-installation (noindex)
+- https://www.findroofingpros.com/minnesota/edina/roof-repair (noindex)
+- https://www.findroofingpros.com/minnesota/edina/roof-replacement (noindex)
+- https://www.findroofingpros.com/minnesota/edina/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/mississippi/gulfport/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/mississippi/gulfport/commercial-roofing (noindex)
+- https://www.findroofingpros.com/mississippi/gulfport/metal-roofing (noindex)
+- https://www.findroofingpros.com/mississippi/gulfport/residential-roofing (noindex)
+- https://www.findroofingpros.com/mississippi/gulfport/roof-installation (noindex)
+- https://www.findroofingpros.com/mississippi/gulfport/roof-repair (noindex)
+- https://www.findroofingpros.com/mississippi/gulfport/roof-replacement (noindex)
+- https://www.findroofingpros.com/missouri/columbia/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/missouri/columbia/commercial-roofing (noindex)
+- https://www.findroofingpros.com/missouri/columbia/flat-roofing (noindex)
+- https://www.findroofingpros.com/missouri/columbia/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/missouri/columbia/metal-roofing (noindex)
+- https://www.findroofingpros.com/missouri/columbia/residential-roofing (noindex)
+- https://www.findroofingpros.com/missouri/columbia/roof-inspection (noindex)
+- https://www.findroofingpros.com/missouri/columbia/roof-installation (noindex)
+- https://www.findroofingpros.com/missouri/columbia/roof-repair (noindex)
+- https://www.findroofingpros.com/missouri/columbia/roof-replacement (noindex)
+- https://www.findroofingpros.com/missouri/columbia/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/missouri/ellisville/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/missouri/ellisville/commercial-roofing (noindex)
+- https://www.findroofingpros.com/missouri/ellisville/flat-roofing (noindex)
+- https://www.findroofingpros.com/missouri/ellisville/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/missouri/ellisville/metal-roofing (noindex)
+- https://www.findroofingpros.com/missouri/ellisville/residential-roofing (noindex)
+- https://www.findroofingpros.com/missouri/ellisville/roof-inspection (noindex)
+- https://www.findroofingpros.com/missouri/ellisville/roof-repair (noindex)
+- https://www.findroofingpros.com/missouri/ellisville/roof-replacement (noindex)
+- https://www.findroofingpros.com/missouri/ellisville/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/missouri/fenton/commercial-roofing (noindex)
+- https://www.findroofingpros.com/missouri/fenton/flat-roofing (noindex)
+- https://www.findroofingpros.com/missouri/fenton/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/missouri/fenton/metal-roofing (noindex)
+- https://www.findroofingpros.com/missouri/fenton/residential-roofing (noindex)
+- https://www.findroofingpros.com/missouri/fenton/roof-inspection (noindex)
+- https://www.findroofingpros.com/missouri/fenton/roof-installation (noindex)
+- https://www.findroofingpros.com/missouri/fenton/roof-repair (noindex)
+- https://www.findroofingpros.com/missouri/fenton/roof-replacement (noindex)
+- https://www.findroofingpros.com/missouri/fenton/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/missouri/grain-valley/commercial-roofing (noindex)
+- https://www.findroofingpros.com/missouri/grain-valley/flat-roofing (noindex)
+- https://www.findroofingpros.com/missouri/grain-valley/roof-installation (noindex)
+- https://www.findroofingpros.com/missouri/grain-valley/roof-repair (noindex)
+- https://www.findroofingpros.com/missouri/grain-valley/roof-replacement (noindex)
+- https://www.findroofingpros.com/montana/billings/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/montana/billings/flat-roofing (noindex)
+- https://www.findroofingpros.com/montana/billings/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/montana/billings/metal-roofing (noindex)
+- https://www.findroofingpros.com/montana/billings/residential-roofing (noindex)
+- https://www.findroofingpros.com/montana/billings/roof-inspection (noindex)
+- https://www.findroofingpros.com/montana/billings/roof-installation (noindex)
+- https://www.findroofingpros.com/montana/billings/roof-repair (noindex)
+- https://www.findroofingpros.com/montana/billings/roof-replacement (noindex)
+- https://www.findroofingpros.com/montana/billings/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/new-hampshire/derry/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/new-hampshire/derry/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/new-hampshire/derry/metal-roofing (noindex)
+- https://www.findroofingpros.com/new-hampshire/derry/residential-roofing (noindex)
+- https://www.findroofingpros.com/new-hampshire/derry/roof-inspection (noindex)
+- https://www.findroofingpros.com/new-hampshire/derry/roof-installation (noindex)
+- https://www.findroofingpros.com/new-hampshire/derry/roof-replacement (noindex)
+- https://www.findroofingpros.com/new-jersey/clifton/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/new-jersey/clifton/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/new-jersey/clifton/residential-roofing (noindex)
+- https://www.findroofingpros.com/new-jersey/clifton/roof-installation (noindex)
+- https://www.findroofingpros.com/new-jersey/clifton/roof-repair (noindex)
+- https://www.findroofingpros.com/new-jersey/clifton/roof-replacement (noindex)
+- https://www.findroofingpros.com/new-jersey/east-brunswick/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/new-jersey/east-brunswick/commercial-roofing (noindex)
+- https://www.findroofingpros.com/new-jersey/east-brunswick/flat-roofing (noindex)
+- https://www.findroofingpros.com/new-jersey/east-brunswick/gutter-installation-repair (noindex)
+- https://www.findroofingpros.com/new-jersey/east-brunswick/residential-roofing (noindex)
+- https://www.findroofingpros.com/new-jersey/east-brunswick/roof-installation (noindex)
+- https://www.findroofingpros.com/new-jersey/east-brunswick/roof-repair (noindex)
+- https://www.findroofingpros.com/new-jersey/east-brunswick/roof-replacement (noindex)
+- https://www.findroofingpros.com/new-jersey/east-brunswick/storm-damage-repair (noindex)
+- https://www.findroofingpros.com/new-mexico/albuquerque/asphalt-shingles (noindex)
+- https://www.findroofingpros.com/new-mexico/albuquerque/commercial-roofing (noindex)
+- https://www.findroofingpros.com/new-mexico/albuquerque/flat-roofing (noindex)
+- https://www.findroofingpros.com/new-mexico/albuquerque/foam-roofing (noindex)
+- https://www.findroofingpros.com/new-mexico/albuquerque/metal-roofing (noindex)
+- https://www.findroofingpros.com/new-mexico/albuquerque/residential-roofing (noindex)
 
 </details>
 
@@ -261,76 +323,9 @@ RSS feed `feed.xml`: 20 posts.
 ## profiles
 
 - Candidates: 15123 (not yet checked: 0)
-- Listed: 15055 (previous: 15010)
-- Added: 51, removed: 6
+- Listed: 15055 (previous: 15055)
+- Added: 0, removed: 0
 - Verdicts: pass 15055, noindex 57, canonical-elsewhere 10, http-301 1
-
-<details><summary>Added (51)</summary>
-
-- https://www.findroofingpros.com/alabama/lincoln/palto-solutions-llc
-- https://www.findroofingpros.com/arizona/flagstaff/northern-arizona-roof-services-llc
-- https://www.findroofingpros.com/california/anaheim/hoyt-roofs
-- https://www.findroofingpros.com/florida/brooksville/gladiator-exteriors
-- https://www.findroofingpros.com/florida/brooksville/pj-roofing-inc
-- https://www.findroofingpros.com/florida/middleburg/covenant-roofing-construction-inc
-- https://www.findroofingpros.com/illinois/chicago/chicago-custom-remodeling-inc-30-years-in-business-%EF%B8%8F
-- https://www.findroofingpros.com/illinois/oak-brook/royal-reserve-roofing
-- https://www.findroofingpros.com/indiana/valparaiso/armour-construction
-- https://www.findroofingpros.com/indiana/valparaiso/boyer-roofing-co
-- https://www.findroofingpros.com/indiana/valparaiso/taylor-roofing-siding
-- https://www.findroofingpros.com/indiana/valparaiso/tri-county-roofing-gutters
-- https://www.findroofingpros.com/iowa/waterloo/black-hawk-roof-company-inc
-- https://www.findroofingpros.com/iowa/waterloo/vasquez-roofing
-- https://www.findroofingpros.com/kentucky/paducah/resistant-roofing-llc
-- https://www.findroofingpros.com/maine/bangor/elevation-roofing
-- https://www.findroofingpros.com/maine/bangor/home-roofing-solutions
-- https://www.findroofingpros.com/maryland/havre-de-grace/on-top-of-our-job-roofers-llc
-- https://www.findroofingpros.com/massachusetts/franklin/imperial-construction-carpentry-inc
-- https://www.findroofingpros.com/massachusetts/needham/roost-roofing-and-siding
-- https://www.findroofingpros.com/massachusetts/north-reading/duval-roofing-llc
-- https://www.findroofingpros.com/michigan/rochester-hills/aero-roofing
-- https://www.findroofingpros.com/michigan/rochester-hills/original-roofing-company
-- https://www.findroofingpros.com/minnesota/minnetonka/rocket-roofing-mn
-- https://www.findroofingpros.com/missouri/chesterfield/procraft-exteriors
-- https://www.findroofingpros.com/missouri/chesterfield/v3-contracting
-- https://www.findroofingpros.com/missouri/ofallon/archway-restoration
-- https://www.findroofingpros.com/missouri/ofallon/bastin-roofing
-- https://www.findroofingpros.com/missouri/ofallon/berry-construction-roofing-storm-repair
-- https://www.findroofingpros.com/missouri/wentzville/3-brothers-gutters-roofing
-- https://www.findroofingpros.com/missouri/wentzville/landshark-roofing
-- https://www.findroofingpros.com/missouri/wentzville/roofworx
-- https://www.findroofingpros.com/new-york/hauppauge/all-island-pro-roofing-chimney
-- https://www.findroofingpros.com/ohio/hamilton/jackson-exteriors
-- https://www.findroofingpros.com/ohio/hamilton/reputable-roofing-remodeling
-- https://www.findroofingpros.com/ohio/perrysburg/macke-roofing-home-remodeling
-- https://www.findroofingpros.com/oklahoma/edmond/ib-roofing-construction
-- https://www.findroofingpros.com/oklahoma/mustang/5coat-roofing-construction
-- https://www.findroofingpros.com/oklahoma/mustang/taylormade-exteriors
-- https://www.findroofingpros.com/pennsylvania/horsham/guard-dog-roofing-siding-llc
-- https://www.findroofingpros.com/south-dakota/yankton/blu-roofing
-- https://www.findroofingpros.com/tennessee/memphis/huntingdon-oneill-roofing
-- https://www.findroofingpros.com/texas/aledo/americana-roofing
-- https://www.findroofingpros.com/texas/aledo/dfw-premium-roofing-and-solar
-- https://www.findroofingpros.com/texas/aledo/my-exterior-solutions
-- https://www.findroofingpros.com/texas/aledo/qualis-roofing-construction
-- https://www.findroofingpros.com/virginia/chesterfield/virginia-roofing-and-renovations-llc
-- https://www.findroofingpros.com/washington/issaquah/anderson-roofing-inc
-- https://www.findroofingpros.com/washington/issaquah/stark-roofing-renovation
-- https://www.findroofingpros.com/wisconsin/fond-du-lac/m-w-tighe-roofing-inc
-- https://www.findroofingpros.com/wisconsin/fond-du-lac/roofing-america
-
-</details>
-
-<details><summary>Removed (6)</summary>
-
-- https://www.findroofingpros.com/illinois/chicago/chicago-custom-remodeling-inc-30-years-in-business
-- https://www.findroofingpros.com/mississippi/flowood/dickerson-contracting-llc
-- https://www.findroofingpros.com/missouri/o-fallon/archway-restoration
-- https://www.findroofingpros.com/missouri/o-fallon/bastin-roofing
-- https://www.findroofingpros.com/missouri/o-fallon/berry-construction-roofing-storm-repair
-- https://www.findroofingpros.com/tennessee/memphis/huntingdon-o-neill-roofing
-
-</details>
 
 ## Thin pages Google can still index
 
