@@ -1,23 +1,129 @@
 # Sitemap build 2026-12-27
 
-Checked 3449 pages this run (0 transient, kept previous verdict).
+Checked 1017 pages this run (0 transient, 0 blank; both kept the previous verdict).
 
 ## city
 
 - Candidates: 4959 (not yet checked: 0)
-- Listed: 1453 (previous: 1453)
-- Added: 0, removed: 0
-- Verdicts: noindex 3374, pass 1453, no-canonical 103, http-404 29
+- Listed: 1519 (previous: 1453)
+- Added: 66, removed: 0
+- Verdicts: noindex 3409, pass 1519, http-404 31
 
-## city-service — NOT PUBLISHED
+<details><summary>Added (66)</summary>
 
-- Candidates: 25100 (not yet checked: 0)
-- Listed: 111 (previous: 566)
-- Added: 51, removed: 506
-- Verdicts: noindex 24375, no-canonical 604, pass 111, http-301 9, no-count 1
+- https://www.findroofingpros.com/arizona/flagstaff
+- https://www.findroofingpros.com/arizona/sierra-vista
+- https://www.findroofingpros.com/aurora
+- https://www.findroofingpros.com/colorado/brighton
+- https://www.findroofingpros.com/colorado/golden
+- https://www.findroofingpros.com/delaware/new-castle
+- https://www.findroofingpros.com/delaware/newark
+- https://www.findroofingpros.com/florida/middleburg
+- https://www.findroofingpros.com/florida/new-port-richey
+- https://www.findroofingpros.com/florida/santa-rosa-beach
+- https://www.findroofingpros.com/georgia/hoschton
+- https://www.findroofingpros.com/georgia/mcdonough
+- https://www.findroofingpros.com/georgia/monroe
+- https://www.findroofingpros.com/illinois/lisle
+- https://www.findroofingpros.com/illinois/o-fallon
+- https://www.findroofingpros.com/indiana/kokomo
+- https://www.findroofingpros.com/indiana/warsaw
+- https://www.findroofingpros.com/iowa/cedar-falls
+- https://www.findroofingpros.com/iowa/north-liberty
+- https://www.findroofingpros.com/kentucky/paducah
+- https://www.findroofingpros.com/maine/bangor
+- https://www.findroofingpros.com/maryland/havre-de-grace
+- https://www.findroofingpros.com/maryland/mechanicsville
+- https://www.findroofingpros.com/maryland/middle-river
+- https://www.findroofingpros.com/massachusetts/franklin
+- https://www.findroofingpros.com/massachusetts/needham
+- https://www.findroofingpros.com/massachusetts/north-reading
+- https://www.findroofingpros.com/michigan/ann-arbor
+- https://www.findroofingpros.com/michigan/battle-creek
+- https://www.findroofingpros.com/michigan/rochester-hills
+- https://www.findroofingpros.com/missouri/house-springs
+- https://www.findroofingpros.com/montana/victor
+- https://www.findroofingpros.com/new-mexico/clovis
+- https://www.findroofingpros.com/new-york/croton-on-hudson
+- https://www.findroofingpros.com/new-york/farmingdale
+- https://www.findroofingpros.com/new-york/flushing
+- https://www.findroofingpros.com/new-york/hyde-park
+- https://www.findroofingpros.com/new-york/jamaica
+- https://www.findroofingpros.com/north-carolina/matthews
+- https://www.findroofingpros.com/north-carolina/willow-spring
+- https://www.findroofingpros.com/ohio/chardon
+- https://www.findroofingpros.com/ohio/lewis-center
+- https://www.findroofingpros.com/ohio/lima
+- https://www.findroofingpros.com/oklahoma/mustang
+- https://www.findroofingpros.com/oregon/klamath-falls
+- https://www.findroofingpros.com/oregon/oregon-city
+- https://www.findroofingpros.com/oregon/roseburg
+- https://www.findroofingpros.com/pennsylvania/center-valley
+- https://www.findroofingpros.com/pennsylvania/elizabethtown
+- https://www.findroofingpros.com/pennsylvania/hatboro
+- https://www.findroofingpros.com/pennsylvania/horsham
+- https://www.findroofingpros.com/pennsylvania/newtown
+- https://www.findroofingpros.com/pennsylvania/newtown-square
+- https://www.findroofingpros.com/pennsylvania/reading
+- https://www.findroofingpros.com/pennsylvania/schwenksville
+- https://www.findroofingpros.com/south-carolina/anderson
+- https://www.findroofingpros.com/south-carolina/conway
+- https://www.findroofingpros.com/texas/belton
+- https://www.findroofingpros.com/virginia/charlottesville
+- https://www.findroofingpros.com/virginia/chesterfield
+- https://www.findroofingpros.com/washington/gig-harbor
+- https://www.findroofingpros.com/washington/issaquah
+- https://www.findroofingpros.com/washington/maple-valley
+- https://www.findroofingpros.com/west-virginia/morgantown
+- https://www.findroofingpros.com/wisconsin/chippewa-falls
+- https://www.findroofingpros.com/wisconsin/fond-du-lac
 
-<details><summary>Added (51)</summary>
+</details>
 
+## city-service
+
+- Candidates: 25265 (not yet checked: 0)
+- Listed: 312 (previous: 566)
+- Added: 252, removed: 506
+- Verdicts: noindex 24938, pass 312, http-301 9, http-404 5, no-count 1
+
+<details><summary>Added (252)</summary>
+
+- https://www.findroofingpros.com/arizona/phoenix/asphalt-shingles
+- https://www.findroofingpros.com/arizona/phoenix/commercial-roofing
+- https://www.findroofingpros.com/arizona/phoenix/flat-roofing
+- https://www.findroofingpros.com/arizona/phoenix/foam-roofing
+- https://www.findroofingpros.com/arizona/phoenix/metal-roofing
+- https://www.findroofingpros.com/arizona/phoenix/residential-roofing
+- https://www.findroofingpros.com/arizona/phoenix/roof-inspection
+- https://www.findroofingpros.com/arizona/phoenix/roof-installation
+- https://www.findroofingpros.com/arizona/phoenix/roof-repair
+- https://www.findroofingpros.com/arizona/phoenix/roof-replacement
+- https://www.findroofingpros.com/arizona/phoenix/storm-damage-repair
+- https://www.findroofingpros.com/arizona/phoenix/tile-roofing
+- https://www.findroofingpros.com/arizona/tucson/asphalt-shingles
+- https://www.findroofingpros.com/arizona/tucson/emergency-roofing
+- https://www.findroofingpros.com/arizona/tucson/foam-roofing
+- https://www.findroofingpros.com/arizona/tucson/metal-roofing
+- https://www.findroofingpros.com/arizona/tucson/residential-roofing
+- https://www.findroofingpros.com/arizona/tucson/roof-inspection
+- https://www.findroofingpros.com/arizona/tucson/roof-installation
+- https://www.findroofingpros.com/arizona/tucson/skylight-installation
+- https://www.findroofingpros.com/arizona/tucson/storm-damage-repair
+- https://www.findroofingpros.com/california/sacramento/asphalt-shingles
+- https://www.findroofingpros.com/california/san-francisco/commercial-roofing
+- https://www.findroofingpros.com/california/san-francisco/emergency-roofing
+- https://www.findroofingpros.com/california/san-francisco/flat-roofing
+- https://www.findroofingpros.com/california/san-francisco/metal-roofing
+- https://www.findroofingpros.com/california/san-francisco/storm-damage-repair
+- https://www.findroofingpros.com/california/san-francisco/wood-shake-shingles
+- https://www.findroofingpros.com/california/san-jose/asphalt-shingles
+- https://www.findroofingpros.com/california/san-jose/residential-roofing
+- https://www.findroofingpros.com/california/san-jose/roof-ventilation
+- https://www.findroofingpros.com/california/south-san-francisco/commercial-roofing
+- https://www.findroofingpros.com/colorado/aurora/flat-roofing
+- https://www.findroofingpros.com/colorado/aurora/gutter-installation-repair
+- https://www.findroofingpros.com/colorado/aurora/residential-roofing
 - https://www.findroofingpros.com/colorado/colorado-springs/asphalt-shingles
 - https://www.findroofingpros.com/colorado/colorado-springs/commercial-roofing
 - https://www.findroofingpros.com/colorado/colorado-springs/emergency-roofing
@@ -37,11 +143,140 @@ Checked 3449 pages this run (0 transient, kept previous verdict).
 - https://www.findroofingpros.com/colorado/denver/flat-roofing
 - https://www.findroofingpros.com/colorado/denver/gutter-installation-repair
 - https://www.findroofingpros.com/colorado/denver/metal-roofing
+- https://www.findroofingpros.com/colorado/denver/multi-family-roofing
+- https://www.findroofingpros.com/colorado/denver/residential-roofing
+- https://www.findroofingpros.com/colorado/denver/roof-inspection
+- https://www.findroofingpros.com/colorado/denver/roof-installation
+- https://www.findroofingpros.com/colorado/denver/roof-repair
+- https://www.findroofingpros.com/colorado/denver/roof-replacement
 - https://www.findroofingpros.com/colorado/denver/roof-ventilation
 - https://www.findroofingpros.com/colorado/denver/skylight-installation
+- https://www.findroofingpros.com/colorado/denver/solar-roofing
 - https://www.findroofingpros.com/colorado/denver/storm-damage-repair
 - https://www.findroofingpros.com/colorado/denver/tile-roofing
 - https://www.findroofingpros.com/colorado/denver/wood-shake-shingles
+- https://www.findroofingpros.com/florida/gainesville/storm-damage-repair
+- https://www.findroofingpros.com/florida/jacksonville/asphalt-shingles
+- https://www.findroofingpros.com/florida/jacksonville/chimney-repair-flashing
+- https://www.findroofingpros.com/florida/jacksonville/commercial-roofing
+- https://www.findroofingpros.com/florida/jacksonville/emergency-roofing
+- https://www.findroofingpros.com/florida/jacksonville/flat-roofing
+- https://www.findroofingpros.com/florida/jacksonville/gutter-installation-repair
+- https://www.findroofingpros.com/florida/jacksonville/residential-roofing
+- https://www.findroofingpros.com/florida/jacksonville/roof-inspection
+- https://www.findroofingpros.com/florida/jacksonville/roof-installation
+- https://www.findroofingpros.com/florida/jacksonville/roof-repair
+- https://www.findroofingpros.com/florida/jacksonville/roof-replacement
+- https://www.findroofingpros.com/florida/jacksonville/skylight-installation
+- https://www.findroofingpros.com/florida/jacksonville/storm-damage-repair
+- https://www.findroofingpros.com/florida/jacksonville/tile-roofing
+- https://www.findroofingpros.com/florida/miami/emergency-roofing
+- https://www.findroofingpros.com/florida/miami/roof-repair
+- https://www.findroofingpros.com/florida/miami/storm-damage-repair
+- https://www.findroofingpros.com/florida/miami/tile-roofing
+- https://www.findroofingpros.com/florida/naples/multi-family-roofing
+- https://www.findroofingpros.com/florida/naples/roof-replacement
+- https://www.findroofingpros.com/florida/orlando/asphalt-shingles
+- https://www.findroofingpros.com/florida/orlando/commercial-roofing
+- https://www.findroofingpros.com/florida/orlando/emergency-roofing
+- https://www.findroofingpros.com/florida/orlando/flat-roofing
+- https://www.findroofingpros.com/florida/orlando/metal-roofing
+- https://www.findroofingpros.com/florida/orlando/residential-roofing
+- https://www.findroofingpros.com/florida/orlando/roof-inspection
+- https://www.findroofingpros.com/florida/orlando/roof-installation
+- https://www.findroofingpros.com/florida/orlando/roof-repair
+- https://www.findroofingpros.com/florida/orlando/roof-replacement
+- https://www.findroofingpros.com/florida/orlando/storm-damage-repair
+- https://www.findroofingpros.com/florida/orlando/tile-roofing
+- https://www.findroofingpros.com/florida/tampa/asphalt-shingles
+- https://www.findroofingpros.com/florida/tampa/emergency-roofing
+- https://www.findroofingpros.com/florida/tampa/flat-roofing
+- https://www.findroofingpros.com/florida/tampa/gutter-installation-repair
+- https://www.findroofingpros.com/florida/tampa/industrial-roofing
+- https://www.findroofingpros.com/florida/tampa/metal-roofing
+- https://www.findroofingpros.com/florida/tampa/multi-family-roofing
+- https://www.findroofingpros.com/florida/tampa/residential-roofing
+- https://www.findroofingpros.com/florida/tampa/roof-inspection
+- https://www.findroofingpros.com/florida/tampa/storm-damage-repair
+- https://www.findroofingpros.com/florida/tampa/tile-roofing
+- https://www.findroofingpros.com/georgia/covington/roof-repair
+- https://www.findroofingpros.com/illinois/aurora/residential-roofing
+- https://www.findroofingpros.com/illinois/chicago/asphalt-shingles
+- https://www.findroofingpros.com/illinois/chicago/emergency-roofing
+- https://www.findroofingpros.com/illinois/chicago/flat-roofing
+- https://www.findroofingpros.com/illinois/chicago/gutter-installation-repair
+- https://www.findroofingpros.com/illinois/chicago/roof-inspection
+- https://www.findroofingpros.com/illinois/chicago/roof-installation
+- https://www.findroofingpros.com/illinois/chicago/roof-replacement
+- https://www.findroofingpros.com/illinois/chicago/storm-damage-repair
+- https://www.findroofingpros.com/indiana/indianapolis/asphalt-shingles
+- https://www.findroofingpros.com/indiana/indianapolis/emergency-roofing
+- https://www.findroofingpros.com/indiana/indianapolis/flat-roofing
+- https://www.findroofingpros.com/indiana/indianapolis/gutter-installation-repair
+- https://www.findroofingpros.com/indiana/indianapolis/metal-roofing
+- https://www.findroofingpros.com/indiana/indianapolis/residential-roofing
+- https://www.findroofingpros.com/indiana/indianapolis/roof-inspection
+- https://www.findroofingpros.com/indiana/indianapolis/roof-installation
+- https://www.findroofingpros.com/indiana/indianapolis/roof-repair
+- https://www.findroofingpros.com/indiana/indianapolis/roof-replacement
+- https://www.findroofingpros.com/indiana/indianapolis/storm-damage-repair
+- https://www.findroofingpros.com/kentucky/louisville/asphalt-shingles
+- https://www.findroofingpros.com/kentucky/louisville/commercial-roofing
+- https://www.findroofingpros.com/kentucky/louisville/flat-roofing
+- https://www.findroofingpros.com/kentucky/louisville/gutter-installation-repair
+- https://www.findroofingpros.com/kentucky/louisville/metal-roofing
+- https://www.findroofingpros.com/kentucky/louisville/residential-roofing
+- https://www.findroofingpros.com/kentucky/louisville/roof-inspection
+- https://www.findroofingpros.com/kentucky/louisville/roof-installation
+- https://www.findroofingpros.com/kentucky/louisville/roof-replacement
+- https://www.findroofingpros.com/kentucky/louisville/storm-damage-repair
+- https://www.findroofingpros.com/nebraska/omaha/asphalt-shingles
+- https://www.findroofingpros.com/nebraska/omaha/commercial-roofing
+- https://www.findroofingpros.com/nebraska/omaha/emergency-roofing
+- https://www.findroofingpros.com/nebraska/omaha/flat-roofing
+- https://www.findroofingpros.com/nebraska/omaha/gutter-installation-repair
+- https://www.findroofingpros.com/nebraska/omaha/industrial-roofing
+- https://www.findroofingpros.com/nebraska/omaha/metal-roofing
+- https://www.findroofingpros.com/nebraska/omaha/residential-roofing
+- https://www.findroofingpros.com/nebraska/omaha/roof-inspection
+- https://www.findroofingpros.com/nebraska/omaha/roof-installation
+- https://www.findroofingpros.com/nebraska/omaha/roof-repair
+- https://www.findroofingpros.com/nebraska/omaha/roof-replacement
+- https://www.findroofingpros.com/nebraska/omaha/slate-roofing
+- https://www.findroofingpros.com/nebraska/omaha/storm-damage-repair
+- https://www.findroofingpros.com/nebraska/omaha/tile-roofing
+- https://www.findroofingpros.com/nebraska/omaha/wood-shake-shingles
+- https://www.findroofingpros.com/north-carolina/raleigh/asphalt-shingles
+- https://www.findroofingpros.com/north-carolina/raleigh/residential-roofing
+- https://www.findroofingpros.com/north-carolina/raleigh/roof-inspection
+- https://www.findroofingpros.com/north-carolina/raleigh/roof-installation
+- https://www.findroofingpros.com/north-carolina/raleigh/storm-damage-repair
+- https://www.findroofingpros.com/oklahoma/oklahoma-city/asphalt-shingles
+- https://www.findroofingpros.com/oklahoma/oklahoma-city/commercial-roofing
+- https://www.findroofingpros.com/oklahoma/oklahoma-city/emergency-roofing
+- https://www.findroofingpros.com/oklahoma/oklahoma-city/flat-roofing
+- https://www.findroofingpros.com/oklahoma/oklahoma-city/gutter-installation-repair
+- https://www.findroofingpros.com/oklahoma/oklahoma-city/metal-roofing
+- https://www.findroofingpros.com/oklahoma/oklahoma-city/residential-roofing
+- https://www.findroofingpros.com/oklahoma/oklahoma-city/roof-inspection
+- https://www.findroofingpros.com/oklahoma/oklahoma-city/roof-installation
+- https://www.findroofingpros.com/oklahoma/oklahoma-city/roof-replacement
+- https://www.findroofingpros.com/oklahoma/oklahoma-city/storm-damage-repair
+- https://www.findroofingpros.com/texas/austin/asphalt-shingles
+- https://www.findroofingpros.com/texas/austin/commercial-roofing
+- https://www.findroofingpros.com/texas/austin/emergency-roofing
+- https://www.findroofingpros.com/texas/austin/flat-roofing
+- https://www.findroofingpros.com/texas/austin/gutter-installation-repair
+- https://www.findroofingpros.com/texas/austin/industrial-roofing
+- https://www.findroofingpros.com/texas/austin/metal-roofing
+- https://www.findroofingpros.com/texas/austin/multi-family-roofing
+- https://www.findroofingpros.com/texas/austin/roof-inspection
+- https://www.findroofingpros.com/texas/austin/roof-installation
+- https://www.findroofingpros.com/texas/austin/roof-repair
+- https://www.findroofingpros.com/texas/austin/roof-replacement
+- https://www.findroofingpros.com/texas/austin/solar-roofing
+- https://www.findroofingpros.com/texas/austin/storm-damage-repair
+- https://www.findroofingpros.com/texas/austin/tile-roofing
 - https://www.findroofingpros.com/texas/dallas/asphalt-shingles
 - https://www.findroofingpros.com/texas/dallas/commercial-roofing
 - https://www.findroofingpros.com/texas/dallas/emergency-roofing
@@ -54,21 +289,6 @@ Checked 3449 pages this run (0 transient, kept previous verdict).
 - https://www.findroofingpros.com/texas/dallas/slate-roofing
 - https://www.findroofingpros.com/texas/dallas/storm-damage-repair
 - https://www.findroofingpros.com/texas/dallas/tile-roofing
-- https://www.findroofingpros.com/texas/fort-worth/asphalt-shingles
-- https://www.findroofingpros.com/texas/fort-worth/commercial-roofing
-- https://www.findroofingpros.com/texas/fort-worth/emergency-roofing
-- https://www.findroofingpros.com/texas/fort-worth/flat-roofing
-- https://www.findroofingpros.com/texas/fort-worth/gutter-installation-repair
-- https://www.findroofingpros.com/texas/fort-worth/industrial-roofing
-- https://www.findroofingpros.com/texas/fort-worth/metal-roofing
-- https://www.findroofingpros.com/texas/fort-worth/residential-roofing
-- https://www.findroofingpros.com/texas/fort-worth/roof-inspection
-- https://www.findroofingpros.com/texas/fort-worth/roof-installation
-- https://www.findroofingpros.com/texas/fort-worth/roof-repair
-- https://www.findroofingpros.com/texas/fort-worth/roof-replacement
-- https://www.findroofingpros.com/texas/fort-worth/slate-roofing
-- https://www.findroofingpros.com/texas/fort-worth/storm-damage-repair
-- https://www.findroofingpros.com/texas/fort-worth/tile-roofing
 
 </details>
 
@@ -316,10 +536,46 @@ RSS feed `feed.xml`: 20 posts.
 
 ## profiles
 
-- Candidates: 15123 (not yet checked: 0)
+- Candidates: 15135 (not yet checked: 0)
 - Listed: 15055 (previous: 15055)
-- Added: 0, removed: 0
-- Verdicts: pass 15055, noindex 57, canonical-elsewhere 10, http-301 1
+- Added: 13, removed: 13
+- Verdicts: pass 15055, noindex 56, http-301 14, canonical-elsewhere 10
+
+<details><summary>Added (13)</summary>
+
+- https://www.findroofingpros.com/arizona/sierra-vista/brenners-roofing
+- https://www.findroofingpros.com/colorado/brighton/advanced-roofing-and-decking-solutions
+- https://www.findroofingpros.com/illinois/ofallon/alexander-roofing-exteriors
+- https://www.findroofingpros.com/indiana/bloomfield/jl-graber-builders-llc
+- https://www.findroofingpros.com/indiana/kokomo/bergstrom-home-improvement
+- https://www.findroofingpros.com/new-mexico/clovis/roof-smith
+- https://www.findroofingpros.com/pennsylvania/hatboro/jeff-leopold-general-contractors
+- https://www.findroofingpros.com/pennsylvania/malvern/5-star-exterior
+- https://www.findroofingpros.com/pennsylvania/schwenksville/kesting-construction
+- https://www.findroofingpros.com/texas/hutto/new-r%C3%BCf-residential-and-commercial-roofing-hutto
+- https://www.findroofingpros.com/virginia/virginia-beach/sb-roofing-inc
+- https://www.findroofingpros.com/washington/spokane/greystone-home-solutions
+- https://www.findroofingpros.com/wisconsin/verona/sun-vault-roofing
+
+</details>
+
+<details><summary>Removed (13)</summary>
+
+- https://www.findroofingpros.com/alabama/lincoln/palto-construction-and-roofing-llc (http-301)
+- https://www.findroofingpros.com/arizona/gilbert/arizona-roofing-systems-8700 (http-301)
+- https://www.findroofingpros.com/arkansas/hot-springs/speedy-gonzalez-roofing-5094 (http-301)
+- https://www.findroofingpros.com/indiana/carmel/hudson-roofing-14967 (http-301)
+- https://www.findroofingpros.com/new-jersey/spring-lake/paramount-home-solutions-16018 (http-301)
+- https://www.findroofingpros.com/north-carolina/wilmington/province-roofing-and-construction-llc (http-301)
+- https://www.findroofingpros.com/ohio/cincinnati/ford-son-roofing-co-15462 (http-301)
+- https://www.findroofingpros.com/pennsylvania/malvern/5-star-exterior-17569 (http-301)
+- https://www.findroofingpros.com/texas/belton/birdcreek-roofing-12245 (http-301)
+- https://www.findroofingpros.com/texas/hutto/new-ruf-residential-and-commercial-roofing-hutto (http-301)
+- https://www.findroofingpros.com/washington/lynnwood/roofing-specialists-northwest-2276 (http-301)
+- https://www.findroofingpros.com/washington/mukilteo/america-1st-roofing-builders-inc-6924 (http-301)
+- https://www.findroofingpros.com/wisconsin/madison/sun-vault-roofing (http-301)
+
+</details>
 
 ## Thin pages Google can still index
 
