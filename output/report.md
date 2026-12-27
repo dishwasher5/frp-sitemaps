@@ -1,26 +1,20 @@
-# Sitemap build 2026-12-26
+# Sitemap build 2026-12-27
 
-Checked 9000 pages this run (0 transient, kept previous verdict).
+Checked 3449 pages this run (0 transient, kept previous verdict).
 
 ## city
 
 - Candidates: 4959 (not yet checked: 0)
-- Listed: 1453 (previous: 1454)
-- Added: 0, removed: 1
+- Listed: 1453 (previous: 1453)
+- Added: 0, removed: 0
 - Verdicts: noindex 3374, pass 1453, no-canonical 103, http-404 29
-
-<details><summary>Removed (1)</summary>
-
-- https://www.findroofingpros.com/texas/belton (noindex)
-
-</details>
 
 ## city-service — NOT PUBLISHED
 
 - Candidates: 25100 (not yet checked: 0)
 - Listed: 111 (previous: 566)
 - Added: 51, removed: 506
-- Verdicts: noindex 24356, no-canonical 623, pass 111, http-301 9, no-count 1
+- Verdicts: noindex 24375, no-canonical 604, pass 111, http-301 9, no-count 1
 
 <details><summary>Added (51)</summary>
 
