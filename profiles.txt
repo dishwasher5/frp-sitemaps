@@ -356,6 +356,7 @@ arizona/scottsdale/the-arizona-roof-co
 arizona/scottsdale/travek-remodeling-roofing
 arizona/sedona/bestway-roofing-inc
 arizona/show-low/craftbuilt-roofing
+arizona/sierra-vista/brenners-roofing
 arizona/sierra-vista/mr-fix-it-of-sierra-vista
 arizona/sierra-vista/one-call-for-all-llc
 arizona/snowflake/all-custom-exteriors
@@ -1526,6 +1527,7 @@ colorado/boulder/morrison-roofing-restoration-llc
 colorado/boulder/signature-services-roofing
 colorado/boulder/thomsen-roofing
 colorado/brighton/a-h-roofing-llc
+colorado/brighton/advanced-roofing-and-decking-solutions
 colorado/brighton/titan-applicators
 colorado/broomfield/colorado-weather-coatings
 colorado/broomfield/mile-high-exterior-construction
@@ -4525,6 +4527,7 @@ illinois/oakbrook-terrace/power-home-remodeling
 illinois/oakbrook-terrace/red-line-roofing
 illinois/oakwood-hills/benjamin-brothers-roofing-exteriors
 illinois/ofallon/1st-source-contractors
+illinois/ofallon/alexander-roofing-exteriors
 illinois/oregon/boss-roofing-experts
 illinois/orland-park/a-quality-home-improvement-inc
 illinois/orland-park/aj-exteriors-roofing-inc
@@ -4716,6 +4719,7 @@ indiana/bainbridge/red-beard-roofing
 indiana/bedford/amish-roofers
 indiana/bedford/pritchett-brothers-roofing-exteriors
 indiana/berne/d-a-quality-roofing-llc
+indiana/bloomfield/jl-graber-builders-llc
 indiana/bloomington/ami-roofing-contractors-inc
 indiana/bloomington/cornerstone-roofing
 indiana/bloomington/mobleys-roofing-siding-remodels
@@ -4923,6 +4927,7 @@ indiana/jasper/helming-brothers-inc
 indiana/jasper/schmidt-contracting-inc
 indiana/jeffersonville/palmer-roofing-and-sheet-metal
 indiana/jeffersonville/tjm-construction-and-remodeling
+indiana/kokomo/bergstrom-home-improvement
 indiana/kokomo/hp-mcpike-construction-storage
 indiana/kokomo/porter-roofing-restoration
 indiana/lafayette/acpp-construction-services
@@ -8568,6 +8573,7 @@ new-mexico/bosque-farms/j3-systems-a-tecta-america-company
 new-mexico/carlsbad/design-roof-services-llc
 new-mexico/clovis/arise-construction-llc
 new-mexico/clovis/centerline-roofing-construction-inc
+new-mexico/clovis/roof-smith
 new-mexico/edgewood/elevated-roofing-construction-llc
 new-mexico/espa%C3%B1ola/abc-roofing-specialists-inc
 new-mexico/farmington/farmington-construction
@@ -10839,6 +10845,7 @@ pennsylvania/harrisburg/equity-roofing
 pennsylvania/harrisburg/houck
 pennsylvania/harrisburg/pj-fitzpatrick
 pennsylvania/hatboro/c-c-family-roofing-siding
+pennsylvania/hatboro/jeff-leopold-general-contractors
 pennsylvania/hatboro/prime-roofing
 pennsylvania/havertown/o-donnell-roofing-co
 pennsylvania/hazle-township/rwb-roofing-construction-inc
@@ -10911,7 +10918,7 @@ pennsylvania/lock-haven/rtg-solutions
 pennsylvania/loysville/perry-exteriors-llc
 pennsylvania/macungie/lehigh-valley-roofers
 pennsylvania/madison-township/r-n-demeck-roof-management-services-inc
-pennsylvania/malvern/5-star-exterior-17569
+pennsylvania/malvern/5-star-exterior
 pennsylvania/malvern/certitude
 pennsylvania/malvern/certitude-roofing-and-siding
 pennsylvania/malvern/marsh-creek-contracting-llc
@@ -11094,6 +11101,7 @@ pennsylvania/sandy-lake/flexospan-steel-buildings-inc
 pennsylvania/sandy-lake/schlabach-commercial-roofing-restoration
 pennsylvania/saylorsburg/berhel-carl-jr-construction-inc
 pennsylvania/schuylkill-haven/american-remodeling-enterprises-inc
+pennsylvania/schwenksville/kesting-construction
 pennsylvania/schwenksville/paramount-home-solutions
 pennsylvania/schwenksville/realistic-exterior
 pennsylvania/scranton/bf-construction
@@ -12697,7 +12705,6 @@ texas/houston/ez-roof-and-construction
 texas/houston/falcon-construction-and-roofing-inc
 texas/houston/fantastic-construction-llc
 texas/houston/fc-roofing-r-llc
-texas/houston/findroofingpros-editorial-team
 texas/houston/firemans-roofing-llc
 texas/houston/five-star-renovators-roofing
 texas/houston/fix-my-foundation-foundation-repair-houston
@@ -13127,7 +13134,7 @@ texas/hurst/tm-roofing-construction-group
 texas/hutto/bestex-solutions
 texas/hutto/constructx-pro-exteriors
 texas/hutto/fults-roofing-company
-texas/hutto/new-ruf-residential-and-commercial-roofing-hutto
+texas/hutto/new-r%C3%BCf-residential-and-commercial-roofing-hutto
 texas/idalou/resolve-roofing
 texas/irving/911-exteriors-roofing-and-construction
 texas/irving/a-l-foam-llc
@@ -14319,6 +14326,7 @@ virginia/virginia-beach/reitzel-home-improvement
 virginia/virginia-beach/reitzel-roofing-and-exteriors
 virginia/virginia-beach/respros-roofing-siding-and-gutters
 virginia/virginia-beach/roof-services-a-tecta-america-company-llc-virginia-beach
+virginia/virginia-beach/sb-roofing-inc
 virginia/virginia-beach/seaboard-construction
 virginia/virginia-beach/sunbum-solar-and-roofing
 virginia/virginia-beach/united-roofing-corporation
@@ -14636,6 +14644,7 @@ washington/spokane/first-rate-roofing-services
 washington/spokane/fisher-construction-group
 washington/spokane/flat-roof-pros-inc
 washington/spokane/greater-american-construction
+washington/spokane/greystone-home-solutions
 washington/spokane/henderson-roofing
 washington/spokane/morris-clark-siding-roofing
 washington/spokane/signature-exteriors
@@ -14909,7 +14918,6 @@ wisconsin/madison/pro-woodcare
 wisconsin/madison/ridge-top-exteriors
 wisconsin/madison/rji-professionals-inc
 wisconsin/madison/southern-wi-roofing-co-inc
-wisconsin/madison/sun-vault-roofing
 wisconsin/madison/the-roofing-xperts
 wisconsin/madison/thebco-windows-doors-siding
 wisconsin/madison/tilsen-roofing-co-inc
@@ -15044,6 +15052,7 @@ wisconsin/twin-lakes/absolute-roofing
 wisconsin/two-rivers/last-drop-roofing-llc
 wisconsin/two-rivers/twin-rivers-improvement
 wisconsin/verona/craftsman-exteriors
+wisconsin/verona/sun-vault-roofing
 wisconsin/waterford/srs-roofing-sheet-metal
 wisconsin/watertown/complete-roofing
 wisconsin/watertown/j-b-quality-roofing

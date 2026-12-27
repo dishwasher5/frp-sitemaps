@@ -217,12 +217,16 @@ def check_url(url, cfg, group, limiter, deadline):
     min_c = group.get("min_contractors", cfg["rules"]["min_contractors"])
     if urlsplit(url).path.strip("/").lower() in cfg["rules"].get("thin_exempt", []):
         min_c = 0  # page has its own guide copy, so it isn't thin even with few listings
-    status, headers, body = fetch(url, cfg, limiter)
+    address = url
+    if url in group.get("keep_urls", ()):   # own copy, so no listing minimum; BD caches pages, so ask uncached
+        min_c = 0
+        address = f"{url}?fresh={int(time.time())}"
+    status, headers, body = fetch(address, cfg, limiter)
     info = inspect(url, status, headers, body)
     ok, reason = verdict(url, info, cfg["rules"], min_c)
     if reason == TRANSIENT:  # one retry after a pause before calling it transient
         time.sleep(5)
-        status, headers, body = fetch(url, cfg, limiter)
+        status, headers, body = fetch(address, cfg, limiter)
         info = inspect(url, status, headers, body)
         ok, reason = verdict(url, info, cfg["rules"], min_c)
     return url, {"ok": ok, "reason": reason, "count": info["count"],
@@ -310,6 +314,15 @@ def candidate_sets(cfg, group):
                     native.add(site + path)
     excluded = {site + p.strip("/") for p in group.get("exclude", [])}
     return urls - excluded, native - excluded
+
+
+def keep_urls(cfg, group):
+    """URLs in group["keep_list"] (one path per line): rechecked on every run."""
+    if not group.get("keep_list"):
+        return set()
+    with open(os.path.join(ROOT, group["keep_list"]), encoding="utf-8") as f:
+        paths = (line.split("#", 1)[0].strip().strip("/") for line in f)
+        return {cfg["site"].rstrip("/") + "/" + p for p in paths if p}
 
 
 def assign_groups(cfg, sets):
@@ -511,8 +524,10 @@ def main():
     for group in cfg["group"]:
         for url in group_cands.get(group["name"], []):
             rec = state.get(url)
-            if is_due(rec, today, cfg, args.full, group):
-                priority = 0 if rec is None or rec.get("retry") or rec.get("fp") == BLANK_FP else (1 if rec.get("ok") else 2)
+            group.setdefault("keep_urls", keep_urls(cfg, group))
+            kept = url in group["keep_urls"]
+            if kept or is_due(rec, today, cfg, args.full, group):
+                priority = 0 if kept or rec is None or rec.get("retry") or rec.get("fp") == BLANK_FP else (1 if rec.get("ok") else 2)
                 jobs.append((priority, rec.get("checked", "") if rec else "", url, group))
     jobs.sort(key=lambda j: (j[0], j[1]))
     if not args.full:

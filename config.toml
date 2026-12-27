@@ -80,6 +80,8 @@ allow_sources = ["filedata/cache/xml-sitemaps/profile_search_results-city_name-s
 allow_list = "redirects/chooser-city-services.txt"
 # 21 Nov: BD regenerated its file and dropped 16 KEEP pages, so the group fell under min_urls daily.
 extra_list = "redirects/city-service-keep.txt"
+# 27 Dec: pages released from noindex kept their old verdict for 7 days, and BD serves cached pages.
+keep_list = "redirects/city-service-keep.txt"
 exclude = []
 
 [[group]]
