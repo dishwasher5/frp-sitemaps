@@ -113,6 +113,13 @@ def _norm(url):
     return f"{p.scheme.lower()}://{p.netloc.lower()}{unquote(html.unescape(p.path)).rstrip('/') or '/'}"
 
 
+# BD sometimes answers 200 with a ~200 byte script redirect instead of the page. That is a failed check, not a
+# verdict: keep what we had, try again on the next run, and never follow the script.
+BLANK = "blank"
+MIN_PAGE_BYTES = 1000
+BLANK_FP = hashlib.sha1(b"").hexdigest()[:16]   # what earlier builds stored for those replies
+
+
 def fingerprint(body):
     """Hash of the page's main content (from the first <h1> to the last <footer>, visible text only), so a
     lastmod moves when listings or copy change but not for tokens, scripts or site-wide header/footer edits."""
@@ -126,7 +133,8 @@ def fingerprint(body):
 
 def inspect(url, status, headers, body):
     """Extract the signals the rules need from one fetched page."""
-    info = {"status": status, "noindex": False, "canonical": None, "count": None, "modified": None,
+    info = {"blank": status == 200 and len(body.encode()) < MIN_PAGE_BYTES,
+            "status": status, "noindex": False, "canonical": None, "count": None, "modified": None,
             "published": None, "fp": fingerprint(body) if status == 200 and body else None}
     m = MODIFIED_RE.search(body)
     if m:
@@ -181,6 +189,8 @@ def verdict(url, info, rules, min_contractors):
     s = info["status"]
     if s is None or s in (403, 429) or s >= 500:
         return None, TRANSIENT
+    if info.get("blank"):
+        return None, BLANK
     if s != 200:
         return False, f"http-{s}"
     if is_future(info.get("published")):
@@ -409,6 +419,8 @@ def is_due(rec, today, cfg, full, group=None):
         return True
     if rec.get("reason") == "scheduled":  # re-check daily so it goes in on its release day
         return True
+    if rec.get("retry") or rec.get("fp") == BLANK_FP:
+        return True
     age = (today - date.fromisoformat(rec["checked"])).days
     group = group or {}
     # A group can set its own pace (the ~17k profiles can't all be re-checked daily).
@@ -500,7 +512,7 @@ def main():
         for url in group_cands.get(group["name"], []):
             rec = state.get(url)
             if is_due(rec, today, cfg, args.full, group):
-                priority = 0 if rec is None else (1 if rec.get("ok") else 2)
+                priority = 0 if rec is None or rec.get("retry") or rec.get("fp") == BLANK_FP else (1 if rec.get("ok") else 2)
                 jobs.append((priority, rec.get("checked", "") if rec else "", url, group))
     jobs.sort(key=lambda j: (j[0], j[1]))
     if not args.full:
@@ -525,7 +537,12 @@ def main():
     for url, r in results.items():
         if r is None or r["reason"] == TRANSIENT:
             continue
+        if r["reason"] == BLANK:
+            if url in state:
+                state[url]["retry"] = True
+            continue
         rec = state.get(url, {"first_seen": today.isoformat()})
+        rec.pop("retry", None)
         changed = rec.get("ok") != r["ok"] or rec.get("count") != r["count"]
         if r.get("fp"):
             if rec.get("fp") and rec["fp"] != r["fp"]:
@@ -551,7 +568,8 @@ def main():
 
     # 5. Write sitemaps, behind the shrink guard.
     report = [f"# Sitemap build {today}", "",
-              f"Checked {len(attempted)} pages this run ({transient} transient, kept previous verdict).", ""]
+              f"Checked {len(attempted)} pages this run ({transient} transient, "
+              f"{sum(1 for r in attempted if r['reason'] == BLANK)} blank; both kept the previous verdict).", ""]
     for group in cfg["group"]:
         name = group["name"]
         if name not in group_cands:
