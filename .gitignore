@@ -5,3 +5,18 @@ redirects/301-*.csv
 redirects/target-status.json
 redirects/target-status.json.tmp
 redirects/unmapped.txt
+
+# Member / lead data dumps (contain emails and phone numbers) — never commit; repo is public
+redirects/members-full.json
+redirects/m3-*backup.json
+tools/cache/
+categories/full/
+h10/m17-bios.json
+h10/backup/deleted-members/
+h10/backup/users-*.json
+h10/backup/leads-*.json
+h10/backup/newsletter-*.json
+
+# Local working scripts and data, not for the public repo (2026-12-28)
+h10/
+categories/
