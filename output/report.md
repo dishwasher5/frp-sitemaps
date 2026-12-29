@@ -1,13 +1,20 @@
-# Sitemap build 2026-12-28
+# Sitemap build 2026-12-29
 
-Checked 6570 pages this run (0 transient, 0 blank; both kept the previous verdict).
+Checked 3332 pages this run (0 transient, 0 blank; both kept the previous verdict).
 
 ## city
 
 - Candidates: 4959 (not yet checked: 0)
-- Listed: 1519 (previous: 1519)
-- Added: 0, removed: 0
-- Verdicts: noindex 3409, pass 1519, http-404 31
+- Listed: 1521 (previous: 1519)
+- Added: 2, removed: 0
+- Verdicts: noindex 3407, pass 1521, http-404 31
+
+<details><summary>Added (2)</summary>
+
+- https://www.findroofingpros.com/andover
+- https://www.findroofingpros.com/bedford
+
+</details>
 
 ## city-service
 
