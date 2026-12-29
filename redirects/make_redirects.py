@@ -31,7 +31,7 @@ from collections import Counter, defaultdict
 
 SITE = "https://www.findroofingpros.com"
 SM = SITE + "/filedata/cache/xml-sitemaps/"
-UA = "Mozilla/5.0 (compatible; FRPSitemapBuilder/1.0; +https://www.findroofingpros.com)"
+UA = "FRPSitemapBuilder/1.0"
 LEADER_RATIO = 2.0
 CSV_CHUNK = 2000            # rows per CSV file, so one bad import is easy to redo
 

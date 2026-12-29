@@ -18,7 +18,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 SITE = "https://www.findroofingpros.com"
-UA = "Mozilla/5.0 (compatible; FRPSitemapBuilder/1.0; +https://www.findroofingpros.com)"
+UA = "FRPSitemapBuilder/1.0"
 PER_SECOND = 3.0
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "target-status.json")

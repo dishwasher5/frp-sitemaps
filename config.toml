@@ -1,10 +1,10 @@
 # Settings for build_sitemaps.py. Edit, commit, and the next run uses them.
 
 site = "https://www.findroofingpros.com"
-user_agent = "Mozilla/5.0 (compatible; FRPSitemapBuilder/1.0; +https://www.findroofingpros.com)"
+user_agent = "FRPSitemapBuilder/1.0"
 
-# Crawl pace. 2 requests/second keeps load on the site negligible.
-requests_per_second = 2.0
+# Crawl pace (owner, 29 Dec 2026): at most one request every 2 seconds.
+requests_per_second = 0.5
 workers = 4
 timeout_seconds = 30
 
@@ -12,7 +12,7 @@ timeout_seconds = 30
 # re-checked daily, so a page that turns thin drops out within a day.
 recheck_passing_days = 1
 recheck_failing_days = 7
-max_checks_per_run = 9000
+max_checks_per_run = 8000
 max_runtime_minutes = 300
 
 # If more than this share of checks in a run get 403/429/5xx/timeouts,

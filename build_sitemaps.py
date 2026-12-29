@@ -82,10 +82,15 @@ class RateLimiter:
         time.sleep(max(0.0, slot - now))
 
 
+_LIMITER = None
+
+
 def fetch(url, cfg, limiter=None):
     """Return (status, headers, body). status is None on network errors."""
-    if limiter:
-        limiter.wait()
+    global _LIMITER
+    if _LIMITER is None:
+        _LIMITER = RateLimiter(cfg["requests_per_second"])
+    (limiter or _LIMITER).wait()
     req = urllib.request.Request(url, headers={
         "User-Agent": cfg["user_agent"],
         "Accept": "text/html,application/xhtml+xml,application/xml",
@@ -446,7 +451,7 @@ def is_due(rec, today, cfg, full, group=None):
 
 def run_checks(jobs, cfg):
     """jobs: list of (url, group). Returns {url: result or None}."""
-    limiter = RateLimiter(cfg["requests_per_second"])
+    limiter = _LIMITER or RateLimiter(cfg["requests_per_second"])
     deadline = time.monotonic() + cfg["max_runtime_minutes"] * 60
     results = {}
     done = 0
