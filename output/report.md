@@ -1,18 +1,29 @@
-# Sitemap build 2026-12-29
+# Sitemap build 2026-12-30
 
-Checked 3332 pages this run (0 transient, 0 blank; both kept the previous verdict).
+Checked 8000 pages this run (0 transient, 0 blank; both kept the previous verdict).
 
 ## city
 
 - Candidates: 4959 (not yet checked: 0)
-- Listed: 1521 (previous: 1519)
-- Added: 2, removed: 0
-- Verdicts: noindex 3407, pass 1521, http-404 31
+- Listed: 1534 (previous: 1521)
+- Added: 13, removed: 0
+- Verdicts: noindex 3394, pass 1534, http-404 31
 
-<details><summary>Added (2)</summary>
+<details><summary>Added (13)</summary>
 
-- https://www.findroofingpros.com/andover
-- https://www.findroofingpros.com/bedford
+- https://www.findroofingpros.com/canton
+- https://www.findroofingpros.com/chelsea
+- https://www.findroofingpros.com/cottonwood
+- https://www.findroofingpros.com/elizabethtown
+- https://www.findroofingpros.com/harvey
+- https://www.findroofingpros.com/hudson
+- https://www.findroofingpros.com/independence
+- https://www.findroofingpros.com/milford
+- https://www.findroofingpros.com/new-albany
+- https://www.findroofingpros.com/newark
+- https://www.findroofingpros.com/newtown
+- https://www.findroofingpros.com/pennsylvania/yardley
+- https://www.findroofingpros.com/prospect
 
 </details>
 
@@ -63,9 +74,24 @@ RSS feed `feed.xml`: 20 posts.
 ## profiles
 
 - Candidates: 15135 (not yet checked: 0)
-- Listed: 15055 (previous: 15055)
-- Added: 0, removed: 0
-- Verdicts: pass 15055, noindex 56, http-301 14, canonical-elsewhere 10
+- Listed: 15065 (previous: 15055)
+- Added: 10, removed: 0
+- Verdicts: pass 15065, noindex 56, http-301 14
+
+<details><summary>Added (10)</summary>
+
+- https://www.findroofingpros.com/california/la-ca%C3%B1ada-flintridge/a-s-roofing-contractors
+- https://www.findroofingpros.com/california/newark/roofing-doctor-%E5%B1%8B%E9%A1%B6%E6%A3%80%E4%BF%AE-%EB%A3%A8%ED%95%91-%EB%A3%A8%ED%95%91-%EC%88%98%EB%A6%AC-roofing-contractor
+- https://www.findroofingpros.com/colorado/ca%C3%B1on-city/centerline-roofing
+- https://www.findroofingpros.com/colorado/ca%C3%B1on-city/farha-roofing
+- https://www.findroofingpros.com/hawaii/kapa%CA%BBa/enzos-roofing-inc
+- https://www.findroofingpros.com/massachusetts/bridgewater/kevin-lyman-roo%EF%AC%81ng-company
+- https://www.findroofingpros.com/new-mexico/espa%C3%B1ola/abc-roofing-specialists-inc
+- https://www.findroofingpros.com/texas/houston/roof-replacements-remplazo-de-tejados-y-reparaci%C3%B3n-de-goteras
+- https://www.findroofingpros.com/texas/rockdale/new-r%C3%BCf
+- https://www.findroofingpros.com/wisconsin/hartland/emergency-disaster-recovery-inc-%E1%B5%80%E1%B4%B9
+
+</details>
 
 ## Thin pages Google can still index
 
