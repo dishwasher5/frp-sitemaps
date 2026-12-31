@@ -312,3 +312,4 @@ texas/san-antonio/roof-repair
 texas/san-antonio/roof-replacement
 texas/san-antonio/storm-damage-repair
 texas/san-antonio/tile-roofing
+texas/arlington/roof-replacement
